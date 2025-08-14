@@ -1,0 +1,239 @@
+### 🔍 Get all Employees
+GET http://localhost:4004/odata/v4/employee/Employee
+Accept: application/json
+
+
+### 🔍 Get specific Employee by ID
+GET http://localhost:4004/odata/v4/employee/Employee(102)
+Accept: application/json
+
+
+### 🔍 Get Employee with Skills (expand)
+GET http://localhost:4004/odata/v4/employee/Employee(102)?$expand=skills
+Accept: application/json
+
+
+### ➕ Create new Employee
+POST http://localhost:4004/odata/v4/employee/Employee
+Content-Type: application/json
+Accept: application/json
+
+{
+  "ID": 106,
+  "name": "John D",
+  "role": "Software Developer",
+  "performanceScore": 85
+}
+
+
+### ✏️ Update Employee
+PATCH http://localhost:4004/odata/v4/employee/Employee(106)
+Content-Type: application/json
+Accept: application/json
+
+{
+  "performanceScore": 90
+}
+
+
+### ❌ Delete Employee
+DELETE http://localhost:4004/odata/v4/employee/Employee(106)
+
+
+### 🔍 Get all Skills
+GET http://localhost:4004/odata/v4/employee/Skill
+Accept: application/json
+
+
+### 🔍 Get specific Skill by ID
+GET http://localhost:4004/odata/v4/employee/Skill(301)
+Accept: application/json
+
+
+### 🔍 Get Skills for specific Employee
+GET http://localhost:4004/odata/v4/employee/Skill?$filter=employee_ID eq 102
+Accept: application/json
+
+
+### ➕ Create new Skill (Technical - Expert level)
+POST http://localhost:4004/odata/v4/employee/Skill
+Content-Type: application/json
+Accept: application/json
+
+{
+  "ID": 306,
+  "name": "JavaScript",
+  "level": 5,
+  "category": "Technical",
+  "employee_ID": 102
+}
+
+
+### ➕ Create new Skill (Soft Skills - Intermediate level)
+POST http://localhost:4004/odata/v4/employee/Skill
+Content-Type: application/json
+Accept: application/json
+
+{
+  "ID": 307,
+  "name": "Communication",
+  "level": 3,
+  "category": "Soft Skills",
+  "employee_ID": 102
+}
+
+
+### ➕ Create new Skill (Domain Knowledge - Advanced level)
+POST http://localhost:4004/odata/v4/employee/Skill
+Content-Type: application/json
+Accept: application/json
+
+{
+  "ID": 308,
+  "name": "Financial Analysis",
+  "level": 4,
+  "category": "Domain Knowledge",
+  "employee_ID": 102
+}
+
+
+### ✏️ Update Skill level
+PATCH http://localhost:4004/odata/v4/employee/Skill(306)
+Content-Type: application/json
+Accept: application/json
+
+{
+  "level": 4
+}
+
+
+### ❌ Delete Skill
+DELETE http://localhost:4004/odata/v4/employee/Skill(306)
+
+
+### 🔍 Get all SuggestedCourses
+GET http://localhost:4004/odata/v4/employee/SuggestedCourse
+Accept: application/json
+
+
+### 🔍 Get specific SuggestedCourse by ID
+GET http://localhost:4004/odata/v4/employee/SuggestedCourse(201)
+Accept: application/json
+
+
+### ➕ Create new SuggestedCourse
+POST http://localhost:4004/odata/v4/employee/SuggestedCourse
+Content-Type: application/json
+Accept: application/json
+
+{
+  "ID": 217,
+  "employee_ID": 102,
+  "course_ID": 421
+}
+
+
+### ✏️ Update SuggestedCourse
+PATCH http://localhost:4004/odata/v4/employee/SuggestedCourse(206)
+Content-Type: application/json
+Accept: application/json
+
+{
+  "course_ID": 402
+}
+
+
+### ❌ Delete SuggestedCourse
+DELETE http://localhost:4004/odata/v4/employee/SuggestedCourse(206)
+
+
+### 🔍 Get all TrainingRecommendations
+GET http://localhost:4004/odata/v4/employee/TrainingRecommendation
+Accept: application/json
+
+
+### 🔍 Get specific TrainingRecommendation by ID
+GET http://localhost:4004/odata/v4/employee/TrainingRecommendation(401)
+Accept: application/json
+
+
+### ➕ Create new TrainingRecommendation
+POST http://localhost:4004/odata/v4/employee/TrainingRecommendation
+Content-Type: application/json
+Accept: application/json
+
+{
+  "ID": 406,
+  "courseName": "Advanced Python Course",
+  "platform": "Udemy",
+  "link": "https://www.udemy.com/course/advanced-python/",
+  "skillName": "Python"
+}
+
+
+### ✏️ Update TrainingRecommendation
+PATCH http://localhost:4004/odata/v4/employee/TrainingRecommendation(406)
+Content-Type: application/json
+Accept: application/json
+
+{
+  "platform": "Pluralsight"
+}
+
+
+### ❌ Delete TrainingRecommendation
+DELETE http://localhost:4004/odata/v4/employee/TrainingRecommendation(406)
+
+
+### 🆕 Add Training Recommendations to Suggested Courses (New Function)
+### This function takes training recommendations and adds them to suggested courses for a specific employee
+POST http://localhost:4004/odata/v4/employee/addTrainingRecommendationsToSuggestedCourses
+Content-Type: application/json
+Accept: application/json
+
+{
+  "employeeID": 101,
+  "skillName": "JavaScript"
+}
+
+
+### 🆕 Add ALL Training Recommendations to Suggested Courses for an Employee
+### Leave skillName empty to add all available training recommendations
+POST http://localhost:4004/odata/v4/employee/addTrainingRecommendationsToSuggestedCourses
+Content-Type: application/json
+Accept: application/json
+
+{
+  "employeeID": 102
+}
+
+
+### ➡️ Call Bound Action: analyzeSkillGap for Employee 102
+POST http://localhost:4004/odata/v4/employee/Employee(102)/analyzeSkillGap
+Content-Type: application/json
+Accept: application/json
+
+{}
+
+
+### ➡️ Call Unbound Action: analyzeAllSkillGaps
+POST http://localhost:4004/odata/v4/employee/analyzeAllSkillGaps
+Content-Type: application/json
+Accept: application/json
+
+{}
+
+
+### 📊 Test Enum Values - Get Skills by Category
+GET http://localhost:4004/odata/v4/employee/Skill?$filter=category eq 'Technical'
+Accept: application/json
+
+
+### 📊 Test Enum Values - Get Skills by Level
+GET http://localhost:4004/odata/v4/employee/Skill?$filter=level eq 5
+Accept: application/json
+
+
+### 📊 Get Employee Skills Summary (with expand)
+GET http://localhost:4004/odata/v4/employee/Employee?$expand=skills&$select=ID,name,role,performanceScore,skills
+Accept: application/json

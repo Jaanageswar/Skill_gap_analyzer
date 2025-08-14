@@ -1,0 +1,277 @@
+<mvc:View
+    controllerName="skill.analyzer.empskillanalyzer.controller.Skill_Analyzer"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core"
+    xmlns:layout="sap.ui.layout.form">
+    <Page id="skillAnalyzerPage" title="AI Skill Gap Analysis">
+        
+        <!-- Header -->
+        <customHeader>
+            <Bar id="skillAnalyzerHeader">
+                <contentLeft>
+                    <Button 
+                        id="backToHomeBtn"
+                        icon="sap-icon://nav-back" 
+                        press="onNavigateBack"
+                        tooltip="Back to Home"/>
+                </contentLeft>
+                <contentMiddle>
+                    <Title text="AI-Powered Skill Gap Analyzer" id="skillAnalyzerTitle"/>
+                </contentMiddle>
+                <contentRight>
+                    <core:Icon src="sap-icon://artificial-intelligence" size="2rem" id="aiHeaderIcon"/>
+                </contentRight>
+            </Bar>
+            
+        </customHeader>
+
+        <!-- Body Content -->
+        <content>
+            <ScrollContainer id="skillAnalyzerContent" height="100%" vertical="true">
+                
+                <!-- Employee Selection Section -->
+                <Panel id="employeeSelectionPanel" headerText="Select Employee for Analysis" class="sapUiMediumMargin">
+                    <content>
+                        <VBox id="employeeSelectionBox">
+                            <items>
+                                <HBox id="employeeInputBox" alignItems="Center">
+                                    <items>
+                                        <Label text="Employee:" id="employeeLabel"/>
+                                        <ComboBox 
+                                            id="employeeComboBox"
+                                            placeholder="Select an employee..."
+                                            items="{/Employee}"
+                                            selectionChange="onEmployeeSelectionChange">
+                                            <core:ListItem id="employeeListItem" key="{ID}" text="{name} - {role}"/>
+                                        </ComboBox>
+                                    </items>
+                                </HBox>
+                            </items>
+                        </VBox>
+                    </content>
+                </Panel>
+
+                <!-- AI Analysis Controls -->
+                <Panel id="aiAnalysisPanel" headerText="AI Analysis Controls" class="sapUiMediumMargin">
+                    <content>
+                        <VBox id="aiControlsBox">
+                            <items>
+                                <HBox id="analysisButtonsBox" alignItems="Center">
+                                    <items>
+                                        <Button 
+                                            id="startAnalysisBtn"
+                                            text="Start AI Analysis" 
+                                            type="Emphasized"
+                                            icon="sap-icon://artificial-intelligence"
+                                            press="onStartAIAnalysis"
+                                            enabled="false"/>
+                                        <Button 
+                                            id="generateRecommendationsBtn"
+                                            text="Generate Recommendations" 
+                                            type="Default"
+                                            icon="sap-icon://learning-assistant"
+                                            press="onGenerateRecommendations"
+                                            enabled="false"/>
+                                        <ProgressIndicator 
+                                            id="analysisProgress"
+                                            visible="false"
+                                            width="200px"
+                                            state="Information"/>
+                                    </items>
+                                </HBox>
+                                <Text id="aiStatusText" text="Select an employee to begin AI analysis" class="sapUiSmallMarginTop"/>
+                            </items>
+                        </VBox>
+                    </content>
+                </Panel>
+
+                <!-- Employee Details Section -->
+                <Panel id="employeeDetailsPanel" headerText="Employee Profile" class="sapUiMediumMargin" visible="false">
+                    <content>
+                        <layout:SimpleForm 
+                            id="employeeDetailsForm"
+                            editable="false"
+                            layout="ResponsiveGridLayout"
+                            labelSpanXL="3"
+                            labelSpanL="3"
+                            labelSpanM="3"
+                            labelSpanS="12"
+                            adjustLabelSpan="false"
+                            emptySpanXL="4"
+                            emptySpanL="4"
+                            emptySpanM="4"
+                            emptySpanS="0"
+                            columnsXL="1"
+                            columnsL="1"
+                            columnsM="1"
+                            singleContainerFullSize="false">
+                            <Label text="Name:" id="empNameLabel"/>
+                            <Text id="empNameText"/>
+                            <Label text="Role:" id="empRoleLabel"/>
+                            <Text id="empRoleText"/>
+                            <Label text="Performance Score:" id="empPerformanceLabel"/>
+                            <Text id="empPerformanceText"/>
+                        </layout:SimpleForm>
+                    </content>
+                </Panel>
+
+                <!-- Current Skills Section -->
+                <Panel id="currentSkillsPanel" headerText="Current Skills" class="sapUiMediumMargin" visible="false">
+                    <content>
+                        <Table id="currentSkillsTable" items="{skillsModel>/skills}">
+                            <columns>
+                                <Column id="skillNameColumn">
+                                    <Text text="Skill Name" id="skillNameHeader"/>
+                                </Column>
+                                <Column id="skillLevelColumn">
+                                    <Text text="Level" id="skillLevelHeader"/>
+                                </Column>
+                                <Column id="skillProficiencyColumn">
+                                    <Text text="Proficiency" id="skillProficiencyHeader"/>
+                                </Column>
+                            </columns>
+                            <items>
+                                <ColumnListItem id="skillListItem">
+                                    <cells>
+                                        <Text text="{skillsModel>name}" id="skillNameText"/>
+                                        <Text text="{skillsModel>level}" id="skillLevelText"/>
+                                        <ObjectStatus 
+                                            id="skillProficiencyStatus"
+                                            text="{skillsModel>proficiencyText}" 
+                                            state="{skillsModel>proficiencyState}"/>
+                                    </cells>
+                                </ColumnListItem>
+                            </items>
+                        </Table>
+                    </content>
+                </Panel>
+
+                <!-- AI Analysis Results Section -->
+                <Panel id="aiResultsPanel" headerText="AI Analysis Results" class="sapUiMediumMargin" visible="false">
+                    <content>
+                        <VBox id="aiResultsBox">
+                            <items>
+                                <!-- Skill Gap Analysis -->
+                                <Panel id="skillGapPanel" headerText="Identified Skill Gaps" class="sapUiSmallMargin">
+                                    <content>
+                                        <Table id="skillGapTable" items="{gapModel>/improvementAreas}">
+                                            <columns>
+                                                <Column id="improvementSkillColumn">
+                                                    <Text text="Skill Needing Improvement" id="improvementSkillHeader"/>
+                                                </Column>
+                                                <Column id="currentLevelColumn">
+                                                    <Text text="Current Level" id="currentLevelHeader"/>
+                                                </Column>
+                                                <Column id="requiredLevelColumn">
+                                                    <Text text="Required Level" id="requiredLevelHeader"/>
+                                                </Column>
+                                                <Column id="priorityColumn">
+                                                    <Text text="Priority" id="priorityHeader"/>
+                                                </Column>
+                                                <Column id="impactColumn">
+                                                    <Text text="Impact" id="impactHeader"/>
+                                                </Column>
+                                            </columns>
+                                            <items>
+                                                <ColumnListItem id="gapListItem">
+                                                    <cells>
+                                                        <Text text="{gapModel>name}" id="gapSkillName"/>
+                                                        <Text text="{gapModel>currentLevel}" id="currentLevelText"/>
+                                                        <Text text="{gapModel>requiredLevel}" id="requiredLevelText"/>
+                                                        <ObjectStatus 
+                                                            id="gapPriorityStatus"
+                                                            text="{gapModel>priority}" 
+                                                            state="{gapModel>priorityState}"/>
+                                                        <Text text="{gapModel>impact}" id="gapImpactText"/>
+                                                    </cells>
+                                                </ColumnListItem>
+                                            </items>
+                                        </Table>
+                                    </content>
+                                </Panel>
+
+                                <!-- AI Recommendations -->
+                                <Panel id="recommendationsPanel" headerText="AI-Generated Recommendations" class="sapUiSmallMargin">
+                                    <content>
+                                        <Table id="recommendationsTable" items="{recommendModel>/recommendations}">
+                                            <columns>
+                                                <Column id="courseNameColumn">
+                                                    <Text text="Course Name" id="courseNameHeader"/>
+                                                </Column>
+                                                <Column id="platformColumn">
+                                                    <Text text="Platform" id="platformHeader"/>
+                                                </Column>
+                                                <Column id="skillFocusColumn">
+                                                    <Text text="Skill Focus" id="skillFocusHeader"/>
+                                                </Column>
+                                                <Column id="actionColumn">
+                                                    <Text text="Action" id="actionHeader"/>
+                                                </Column>
+                                            </columns>
+                                            <items>
+                                                <ColumnListItem id="recommendListItem">
+                                                    <cells>
+                                                        <Text text="{recommendModel>courseName}" id="courseNameText"/>
+                                                        <Text text="{recommendModel>platform}" id="platformText"/>
+                                                        <Text text="{recommendModel>skillName}" id="skillFocusText"/>
+                                                        <Link 
+                                                            id="courseLinkAction"
+                                                            text="View Course" 
+                                                            href="{recommendModel>link}"
+                                                            target="_blank"/>
+                                                    </cells>
+                                                </ColumnListItem>
+                                            </items>
+                                        </Table>
+                                    </content>
+                                </Panel>
+
+                                <!-- AI Insights -->
+                                <Panel id="aiInsightsPanel" headerText="AI Insights &amp; Summary" class="sapUiSmallMargin">
+                                    <content>
+                                        <VBox id="insightsBox">
+                                            <items>
+                                                <FormattedText id="aiInsightsText" htmlText="AI analysis will appear here..."/>
+                                                <HBox id="insightActionsBox" class="sapUiSmallMarginTop">
+                                                    <items>
+                                                        <Button 
+                                                            id="exportAnalysisReportBtn"
+                                                            text="Export Report" 
+                                                            icon="sap-icon://download"
+                                                            press="onExportReport"/>
+                                                    </items>
+                                                </HBox>
+                                            </items>
+                                        </VBox>
+                                    </content>
+                                </Panel>
+                                <!-- Chat Dialog removed - using global floating chatbox instead -->
+
+
+                            </items>
+                        </VBox>
+                    </content>
+                </Panel>
+
+            </ScrollContainer>
+        </content>
+
+        <!-- Footer -->
+        <footer>
+            <Bar id="skillAnalyzerFooter">
+                <contentLeft>
+                    <Text id="lastAnalysisText" text=""/>
+                </contentLeft>
+                <contentMiddle>
+                    <Text text="AI-Powered Analysis • Groq Llama 3 Integration" id="aiFooterText"/>
+                </contentMiddle>
+                <contentRight>
+                    <!-- Chat button removed - using global floating chatbox instead -->
+                </contentRight>
+            </Bar>
+            
+        </footer>
+
+    </Page>
+</mvc:View>

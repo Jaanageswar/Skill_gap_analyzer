@@ -1,0 +1,153 @@
+{
+  "_version": "1.65.0",
+  "sap.app": {
+    "id": "skill.analyzer.empskillanalyzer",
+    "type": "application",
+    "i18n": "i18n/i18n.properties",
+    "applicationVersion": {
+      "version": "0.0.1"
+    },
+    "title": "{{appTitle}}",
+    "description": "{{appDescription}}",
+    "resources": "resources.json",
+    "sourceTemplate": {
+      "id": "@sap/generator-fiori:basic",
+      "version": "1.18.3",
+      "toolsId": "f15e7c53-78f2-4457-806a-8199408edfca"
+    },
+    "dataSources": {
+      "mainService": {
+        "uri": "/odata/v4/employee/",
+        "type": "OData",
+        "settings": {
+          "annotations": [],
+          "odataVersion": "4.0"
+        }
+      }
+    }
+  },
+  "sap.ui": {
+    "technology": "UI5",
+    "icons": {
+      "icon": "",
+      "favIcon": "",
+      "phone": "",
+      "phone@2": "",
+      "tablet": "",
+      "tablet@2": ""
+    },
+    "deviceTypes": {
+      "desktop": true,
+      "tablet": true,
+      "phone": true
+    }
+  },
+  "sap.ui5": {
+    "flexEnabled": true,
+    "dependencies": {
+      "minUI5Version": "1.138.1",
+      "libs": {
+        "sap.m": {},
+        "sap.ui.core": {},
+        "sap.f": {},
+        "sap.suite.ui.commons": {}
+      }
+    },
+    "contentDensities": {
+      "compact": true,
+      "cozy": true
+    },
+    "models": {
+      "i18n": {
+        "type": "sap.ui.model.resource.ResourceModel",
+        "settings": {
+          "bundleName": "skill.analyzer.empskillanalyzer.i18n.i18n"
+        }
+      },
+      "": {
+        "dataSource": "mainService",
+        "preload": true,
+        "settings": {
+          "operationMode": "Server",
+          "autoExpandSelect": true,
+          "earlyRequests": true
+        }
+      }
+    },
+    "resources": {
+      "css": [
+        {
+          "uri": "css/style.css"
+        },
+        {
+          "uri": "css/FloatingChatBox.css"
+        }
+      ]
+    },
+    "rootView": {
+      "viewName": "skill.analyzer.empskillanalyzer.view.App",
+      "type": "XML",
+      "async": true,
+      "id": "app"
+    },
+    "routing": {
+      "config": {
+        "routerClass": "sap.m.routing.Router",
+        "viewType": "XML",
+        "async": true,
+        "controllerPath": "skill.analyzer.empskillanalyzer.controller",
+        "controlId": "app",
+        "clearControlAggregation": false
+      },
+      "routes": [
+        {
+          "name": "Home",
+          "pattern": "",
+          "target": ["TargetHome"]
+        },
+        {
+          "name": "SkillAnalyzer",
+          "pattern": "skillanalyzer",
+          "target": ["TargetSkillAnalyzer"]
+        },
+        {
+          "name": "DataManagement",
+          "pattern": "datamanagement",
+          "target": ["TargetDataManagement"]
+        }
+      ],
+      "targets": {
+        "TargetHome": {
+          "viewType": "XML",
+          "viewPath": "skill.analyzer.empskillanalyzer.view",
+          "viewName": "Home",
+          "viewId": "Home",
+          "controlId": "app",
+          "controlAggregation": "pages",
+          "transition": "slide",
+          "clearControlAggregation": false
+        },
+        "TargetSkillAnalyzer": {
+          "viewType": "XML",
+          "viewPath": "skill.analyzer.empskillanalyzer.view",
+          "viewName": "Skill_Analyzer",
+          "viewId": "SkillAnalyzer",
+          "controlId": "app",
+          "controlAggregation": "pages",
+          "transition": "slide",
+          "clearControlAggregation": false
+        },
+        "TargetDataManagement": {
+          "viewType": "XML",
+          "viewPath": "skill.analyzer.empskillanalyzer.view",
+          "viewName": "DataManagement",
+          "viewId": "DataManagement",
+          "controlId": "app",
+          "controlAggregation": "pages",
+          "transition": "slide",
+          "clearControlAggregation": false
+        }
+      }
+    }
+  }
+}

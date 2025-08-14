@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Analyzer-system</title>
+    <style>
+        html, body, body > div, #container, #container-uiarea {
+            height: 100%;
+        }
+        
+        /* Force CSS reload */
+        #homeHeader, .lightBlueHeader {
+            background: #87CEEB !important;
+            height: 5rem;
+        }
+        
+        #homeTitle, .centerHeaderText {
+            color: white !important;
+            font-size: 2.2rem !important;
+            font-weight: 800 !important;
+            text-align: center !important;
+        }
+        
+        .buttonSpacing {
+            gap: 8rem !important;
+            margin: 4rem 0 !important;
+        }
+        
+        .bigButton {
+            min-width: 500px !important;
+            height: 6rem !important;
+            font-size: 1.6rem !important;
+        }
+    </style>
+
+    <!-- Load FloatingChatBox CSS -->
+    <link rel="stylesheet" type="text/css" href="css/FloatingChatBox.css">
+
+    <style>
+    </style>
+    <script
+        id="sap-ui-bootstrap"
+        src="https://sapui5.hana.ondemand.com/1.138.1/resources/sap-ui-core.js"
+        data-sap-ui-theme="sap_horizon"
+        data-sap-ui-resourceroots='{
+            "skill.analyzer.empskillanalyzer": "./"
+        }'
+        data-sap-ui-oninit="module:sap/ui/core/ComponentSupport"
+        data-sap-ui-compatVersion="edge"
+        data-sap-ui-async="true"
+        data-sap-ui-frameOptions="trusted"
+        data-sap-ui-xx-suppressDeactivationOfControllerCode="true"
+        data-sap-ui-preload="async"
+        data-sap-ui-xx-componentPreload="off"
+    ></script>
+    <script>
+        // Suppress passive event listener warnings
+        window.addEventListener('touchmove', function() {}, { passive: true });
+
+        // Note: Global chatbox is now loaded via separate script below
+    </script>
+
+    <!-- Load Global ChatBox -->
+    <script src="js/GlobalChatBox.js"></script>
+</head>
+<body class="sapUiBody sapUiSizeCompact" id="content">
+    <div
+        data-sap-ui-component
+        data-name="skill.analyzer.empskillanalyzer"
+        data-id="container"
+        data-settings='{"id" : "skill.analyzer.empskillanalyzer"}'
+        data-handle-validation="true"
+    ></div>
+</body>
+</html>

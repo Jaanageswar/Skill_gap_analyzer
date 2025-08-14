@@ -1,0 +1,215 @@
+/* Floating Chat Box Styles */
+
+/* Floating chat button */
+.floating-chat-wrapper {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 9999;
+}
+
+.floating-chat-button {
+    width: 60px !important;
+    height: 60px !important;
+    border-radius: 50% !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3) !important;
+    transition: all 0.3s ease !important;
+}
+
+.floating-chat-button:hover {
+    transform: scale(1.1) !important;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4) !important;
+}
+
+.floating-chat-button .sapMBtnIcon {
+    font-size: 1.5rem !important;
+}
+
+/* Chat dialog positioning */
+.floating-chat-dialog {
+    position: fixed !important;
+    bottom: 100px !important;
+    right: 20px !important;
+    top: auto !important;
+    left: auto !important;
+}
+
+.floating-chat-dialog .sapMDialog {
+    margin: 0 !important;
+    max-height: 80vh !important;
+}
+
+/* Chat container */
+.chat-container {
+    padding: 0 !important;
+    height: 100% !important;
+}
+
+/* Messages container */
+.chat-messages-container {
+    padding: 1rem !important;
+    gap: 0.5rem !important;
+}
+
+.chat-scroll-container {
+    border-bottom: 1px solid #e0e0e0 !important;
+    background-color: #fafafa !important;
+}
+
+/* Chat messages */
+.chat-message {
+    padding: 0.75rem 1rem !important;
+    border-radius: 1rem !important;
+    max-width: 85% !important;
+    word-wrap: break-word !important;
+    margin-bottom: 0.5rem !important;
+    line-height: 1.4 !important;
+}
+
+.user-message {
+    background-color: #0070f3 !important;
+    color: white !important;
+    align-self: flex-end !important;
+    margin-left: auto !important;
+    border-bottom-right-radius: 0.25rem !important;
+}
+
+.ai-message {
+    background-color: #e3f2fd !important;
+    color: #1565c0 !important;
+    align-self: flex-start !important;
+    margin-right: auto !important;
+    border-bottom-left-radius: 0.25rem !important;
+    border: 1px solid #bbdefb !important;
+}
+
+/* Typing indicator */
+.typing-indicator {
+    font-style: italic !important;
+    opacity: 0.7 !important;
+    animation: pulse 1.5s infinite !important;
+}
+
+@keyframes pulse {
+    0% { opacity: 0.7; }
+    50% { opacity: 1; }
+    100% { opacity: 0.7; }
+}
+
+/* Input container */
+.chat-input-container {
+    padding: 1rem !important;
+    gap: 0.5rem !important;
+    background-color: white !important;
+    border-top: 1px solid #e0e0e0 !important;
+}
+
+.chat-input-container .sapMInputBase {
+    flex: 1 !important;
+}
+
+.chat-input-container .sapMBtn {
+    min-width: 80px !important;
+}
+
+/* Dialog title and custom header */
+.floating-chat-dialog .sapMDialogTitle {
+    font-weight: 600 !important;
+    color: #1565c0 !important;
+}
+
+.chat-custom-header {
+    padding: 0.75rem 1rem !important;
+    background-color: #f5f5f5 !important;
+    border-bottom: 1px solid #e0e0e0 !important;
+}
+
+.chat-custom-header .sapMText {
+    font-weight: 600 !important;
+    color: #1565c0 !important;
+    font-size: 1rem !important;
+}
+
+.chat-clear-button {
+    min-width: 40px !important;
+    height: 32px !important;
+}
+
+/* Dialog buttons */
+.floating-chat-dialog .sapMDialogBeginButton,
+.floating-chat-dialog .sapMDialogEndButton {
+    min-width: 80px !important;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .floating-chat-wrapper {
+        bottom: 15px;
+        right: 15px;
+    }
+    
+    .floating-chat-button {
+        width: 50px !important;
+        height: 50px !important;
+    }
+    
+    .floating-chat-button .sapMBtnIcon {
+        font-size: 1.25rem !important;
+    }
+    
+    .floating-chat-dialog {
+        bottom: 80px !important;
+        right: 15px !important;
+        left: 15px !important;
+        width: auto !important;
+    }
+    
+    .floating-chat-dialog .sapMDialog {
+        width: 100% !important;
+        max-width: none !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .floating-chat-dialog {
+        bottom: 80px !important;
+        right: 10px !important;
+        left: 10px !important;
+    }
+    
+    .chat-message {
+        max-width: 90% !important;
+        padding: 0.5rem 0.75rem !important;
+    }
+    
+    .chat-input-container {
+        padding: 0.75rem !important;
+    }
+}
+
+/* Accessibility improvements */
+.floating-chat-button:focus {
+    outline: 2px solid #0070f3 !important;
+    outline-offset: 2px !important;
+}
+
+.chat-message:focus {
+    outline: 1px solid #0070f3 !important;
+    outline-offset: 1px !important;
+}
+
+/* Animation for new messages */
+.chat-message {
+    animation: slideIn 0.3s ease-out !important;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

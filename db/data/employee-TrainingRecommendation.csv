@@ -1,0 +1,16 @@
+ID,courseName,platform,link,skillName,createdAt,createdBy,modifiedAt,modifiedBy
+401,Advanced JavaScript Concepts,Udemy,https://udemy.com/advanced-js,JavaScript,2024-01-15T12:00:00Z,system,2024-01-15T12:00:00Z,system
+402,Python for Data Science,Coursera,https://coursera.org/python-data,Python,2024-01-16T12:00:00Z,system,2024-01-16T12:00:00Z,system
+403,UI/UX Design Masterclass,Skillshare,https://skillshare.com/ui-ux,Figma,2024-01-17T12:00:00Z,system,2024-01-17T12:00:00Z,system
+404,Docker and Kubernetes,Pluralsight,https://pluralsight.com/docker,Docker,2024-01-18T12:00:00Z,system,2024-01-18T12:00:00Z,system
+405,Product Management Fundamentals,LinkedIn Learning,https://linkedin.com/product-mgmt,Product Strategy,2024-01-19T12:00:00Z,system,2024-01-19T12:00:00Z,system
+406,Node.js Complete Guide,Udemy,https://udemy.com/nodejs-complete,Node.js,2024-01-20T12:00:00Z,system,2024-01-20T12:00:00Z,system
+407,React Advanced Patterns,Frontend Masters,https://frontendmasters.com/react,React,2024-01-21T12:00:00Z,system,2024-01-21T12:00:00Z,system
+408,Database Design and SQL,Codecademy,https://codecademy.com/sql,SQL,2024-01-22T12:00:00Z,system,2024-01-22T12:00:00Z,system
+409,Software Testing Fundamentals,Udacity,https://udacity.com/testing,Testing,2024-01-23T12:00:00Z,system,2024-01-23T12:00:00Z,system
+410,System Architecture Patterns,O'Reilly,https://oreilly.com/architecture,System Design,2024-01-24T12:00:00Z,system,2024-01-24T12:00:00Z,system
+411,Business Analysis Techniques,Coursera,https://coursera.org/business-analysis,Business Analysis,2024-01-25T12:00:00Z,system,2024-01-25T12:00:00Z,system
+412,Cybersecurity Essentials,edX,https://edx.org/cybersecurity,Security,2024-01-26T12:00:00Z,system,2024-01-26T12:00:00Z,system
+413,Mobile App Development,Udemy,https://udemy.com/mobile-dev,Mobile Development,2024-01-27T12:00:00Z,system,2024-01-27T12:00:00Z,system
+414,AWS Cloud Practitioner,AWS Training,https://aws.amazon.com/training,Cloud Computing,2024-01-28T12:00:00Z,system,2024-01-28T12:00:00Z,system
+415,Agile and Scrum Mastery,Scrum Alliance,https://scrumalliance.org/training,Scrum,2024-01-29T12:00:00Z,system,2024-01-29T12:00:00Z,system

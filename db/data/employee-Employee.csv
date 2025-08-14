@@ -1,0 +1,16 @@
+ID,name,role,performanceScore,createdAt,createdBy,modifiedAt,modifiedBy
+101,John Smith,Software Developer,65,2024-01-15T10:00:00Z,system,2024-01-15T10:00:00Z,system
+102,Sarah Johnson,Data Analyst,100,2024-01-16T09:30:00Z,system,2024-01-16T09:30:00Z,system
+103,Mike Chen,UI/UX Designer,78,2024-01-17T11:15:00Z,system,2024-01-17T11:15:00Z,system
+104,Emily Davis,DevOps Engineer,55,2024-01-18T14:20:00Z,system,2024-01-18T14:20:00Z,system
+105,David Wilson,Product Manager,100,2024-01-19T08:45:00Z,system,2024-01-19T08:45:00Z,system
+106,Lisa Brown,Backend Developer,72,2024-01-20T13:10:00Z,system,2024-01-20T13:10:00Z,system
+107,James Taylor,Frontend Developer,45,2024-01-21T16:30:00Z,system,2024-01-21T16:30:00Z,system
+108,Anna Garcia,Database Administrator,89,2024-01-22T10:45:00Z,system,2024-01-22T10:45:00Z,system
+109,Robert Martinez,QA Engineer,68,2024-01-23T12:00:00Z,system,2024-01-23T12:00:00Z,system
+110,Jennifer Lee,System Architect,95,2024-01-24T09:15:00Z,system,2024-01-24T09:15:00Z,system
+111,Kevin Anderson,Business Analyst,52,2024-01-25T15:20:00Z,system,2024-01-25T15:20:00Z,system
+112,Michelle White,Security Specialist,83,2024-01-26T11:40:00Z,system,2024-01-26T11:40:00Z,system
+113,Daniel Thompson,Mobile Developer,60,2024-01-27T14:55:00Z,system,2024-01-27T14:55:00Z,system
+114,Rachel Clark,Cloud Engineer,100,2024-01-28T08:30:00Z,system,2024-01-28T08:30:00Z,system
+115,Christopher Lewis,Scrum Master,75,2024-01-29T13:25:00Z,system,2024-01-29T13:25:00Z,system

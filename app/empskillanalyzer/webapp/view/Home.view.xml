@@ -1,0 +1,91 @@
+<mvc:View
+    controllerName="skill.analyzer.empskillanalyzer.controller.Home"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core"
+    displayBlock="true">
+
+    <Page id="homePage">
+        <!-- Header with centered title -->
+        <customHeader>
+            <Bar id="homeHeader">
+                <contentMiddle>
+                    <Title text="AI-Powered Skill Gap Analyzer" id="homeTitle"/>
+                </contentMiddle>
+            </Bar>
+        </customHeader>
+
+        <!-- Body Content -->
+        <content>
+            <VBox id="homeContent" alignItems="Center"  justifyContent="Center">
+                
+                <!-- Welcome Section -->
+                <VBox id="welcomeSection" alignItems="Center">
+                    <items>
+                        <core:Icon src="sap-icon://learning-assistant" size="4rem" id="aiIcon"/>
+                        <Title text="Welcome to Intelligent Skill Analysis" id="welcomeTitle"/>
+                        <Text text="Leverage AI to identify skill gaps and get personalized recommendations" id="welcomeText"/>
+                    </items>
+                </VBox>
+
+                <!-- Action Buttons - Side by Side -->
+                <HBox id="actionButtons" alignItems="Center" justifyContent="Center">
+                    <items>
+                        <Button 
+                            id="analyzeSkillsBtn"
+                            text="Analyze Skills with AI" 
+                            type="Emphasized"
+                            icon="sap-icon://chart-axis"
+                            press="onNavigateToSkillAnalyzer"/>
+                        
+                        <Button 
+                            id="manageDataBtn"
+                            text="Manage Employee Data" 
+                            type="Default"
+                            icon="sap-icon://employee"
+                            press="onNavigateToDataManagement"/>
+                    </items>
+                </HBox>
+
+                <!-- AI Features Preview -->
+                <VBox id="featuresSection">
+                    <items>
+                        <Title text="AI-Powered Features" id="featuresTitle" class="centeredTitle" />
+                        <HBox id="featureCards" justifyContent="Center">
+                            <items>
+                                <VBox id="featureCard1">
+                                    <items>
+                                        <core:Icon src="sap-icon://business-objects-experience"  id="featureIcon1" size="2rem" />
+                                        <Text text="Smart Analysis" id="featureText1"/>
+                                    </items>
+                                </VBox>
+                                <VBox id="featureCard2">
+                                    <items>
+                                        <core:Icon src="sap-icon://learning-assistant" id="featureIcon2"/>
+                                        <Text text="Personalized Recommendations" id="featureText2"/>
+                                    </items>
+                                </VBox>
+                                <VBox id="featureCard3">
+                                    <items>
+                                        <core:Icon src="sap-icon://trend-up" id="featureIcon3"/>
+                                        <Text text="Predictive Insights" id="featureText3"/>
+                                    </items>
+                                </VBox>
+                            </items>
+                        </HBox>
+                    </items>
+                </VBox>
+
+            </VBox>
+        </content>
+
+        <!-- Footer -->
+        <footer>
+            <Bar id="homeFooter">
+                <contentMiddle>
+                    <Text text="© 2025 AI Skill Gap Analyzer - Powered by Generative AI" id="footerText"/>
+                </contentMiddle>
+            </Bar>
+        </footer>
+    </Page>
+</mvc:View>

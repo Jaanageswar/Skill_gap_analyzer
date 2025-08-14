@@ -1,0 +1,250 @@
+<mvc:View
+    controllerName="skill.analyzer.empskillanalyzer.controller.DataManagement"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core"
+    displayBlock="true">
+
+    <Page id="dataManagementPage">
+        <customHeader>
+            <Bar id="dataManagementHeader">
+                <contentLeft>
+                    <Button id="backButton" icon="sap-icon://nav-back" press="onNavBack"/>
+                </contentLeft>
+                <contentMiddle>
+                    <Title text="Data Management" id="dataManagementTitle"/>
+                </contentMiddle>
+            </Bar>
+        </customHeader>
+
+        <content>
+            <VBox id="dataManagementContent" class="sapUiMediumMargin">
+                
+                <!-- Employee Skill Search Section -->
+                <Panel id="employeeSkillSearchPanel" headerText="Search Employee Skills" class="sapUiMediumMargin">
+                    <content>
+                        <VBox id="skillSearchVBox" class="sapUiSmallMargin">
+                            <HBox id="skillSearchHBox" alignItems="Center">
+                                <Label id="employeeIdSearchLabel" text="Employee ID:" width="100px"/>
+                                <Input id="employeeSkillSearchInput" 
+                                       placeholder="Enter Employee ID..." 
+                                       value=""
+                                       width="200px"
+                                       submit="onSearchEmployeeSkills"/>
+                                <Button id="searchSkillsBtn" 
+                                        text="Search Skills" 
+                                        icon="sap-icon://search" 
+                                        press="onSearchEmployeeSkills" 
+                                        type="Emphasized"/>
+                            </HBox>
+                        </VBox>
+                    </content>
+                </Panel>
+
+                <!-- Entity Selection -->
+                <Panel id="entitySelectionPanel" headerText="Select Entity to Manage" class="sapUiMediumMargin">
+                    <content>
+                        <HBox id="entityButtons" class="sapUiMediumMargin">
+                            <Button id="employeeBtn" text="Employees" press="onSelectEntity" type="Emphasized">
+                                <customData>
+                                    <core:CustomData key="entity" value="Employee"/>
+                                </customData>
+                            </Button>
+                            <Button id="skillBtn" text="Skills" press="onSelectEntity">
+                                <customData>
+                                    <core:CustomData key="entity" value="Skill"/>
+                                </customData>
+                            </Button>
+                            <Button id="suggestedCourseBtn" text="Suggested Courses" press="onSelectEntity">
+                                <customData>
+                                    <core:CustomData key="entity" value="SuggestedCourse"/>
+                                </customData>
+                            </Button>
+                            <Button id="trainingRecommendationBtn" text="Training Recommendations" press="onSelectEntity">
+                                <customData>
+                                    <core:CustomData key="entity" value="TrainingRecommendation"/>
+                                </customData>
+                            </Button>
+                        </HBox>
+                    </content>
+                </Panel>
+
+                <!-- Employee Management -->
+                <Panel id="employeePanel" headerText="Employee Management" visible="true" class="sapUiMediumMargin">
+                    <content>
+                        <VBox id="employeeManagementVBox">
+                            <HBox id="employeeButtonsHBox" class="sapUiSmallMargin">
+                                <Button id="addEmployeeBtn" text="Add Employee" icon="sap-icon://add" press="onAddEmployee" type="Emphasized"/>
+                                <Button id="refreshEmployeeBtn" text="Refresh" icon="sap-icon://refresh" press="onRefreshEmployees"/>
+                            </HBox>
+                            <Table id="employeeTable" items="{/Employee}" mode="SingleSelect" selectionChange="onEmployeeSelect">
+                                <columns>
+                                    <Column id="employeeIdColumn"><Text id="employeeIdHeader" text="ID"/></Column>
+                                    <Column id="employeeNameColumn"><Text id="employeeNameHeader" text="Name"/></Column>
+                                    <Column id="employeeRoleColumn"><Text id="employeeRoleHeader" text="Role"/></Column>
+                                    <Column id="employeeScoreColumn"><Text id="employeeScoreHeader" text="Performance Score"/></Column>
+                                    <Column id="employeeActionsColumn"><Text id="employeeActionsHeader" text="Actions"/></Column>
+                                </columns>
+                                <items>
+                                    <ColumnListItem id="employeeMgmtListItem">
+                                        <cells>
+                                            <Text id="employeeIdText" text="{ID}"/>
+                                            <Text id="employeeNameText" text="{name}"/>
+                                            <Text id="employeeRoleText" text="{role}"/>
+                                            <Text id="employeeScoreText" text="{performanceScore}"/>
+                                            <HBox id="employeeActionsBox">
+                                                <Button id="editEmployeeBtn" icon="sap-icon://edit" press="onEditEmployee" type="Transparent"/>
+                                                <Button id="deleteEmployeeBtn" icon="sap-icon://delete" press="onDeleteEmployee" type="Transparent"/>
+                                            </HBox>
+                                        </cells>
+                                    </ColumnListItem>
+                                </items>
+                            </Table>
+                        </VBox>
+                    </content>
+                </Panel>
+
+                <!-- Skill Management -->
+                <Panel id="skillPanel" headerText="Skill Management" visible="false" class="sapUiMediumMargin">
+                    <content>
+                        <VBox id="skillManagementVBox">
+                            <HBox id="skillButtonsHBox" class="sapUiSmallMargin">
+                                <Button id="addSkillBtn" text="Add Skill" icon="sap-icon://add" press="onAddSkill" type="Emphasized"/>
+                                <Button id="refreshSkillBtn" text="Refresh" icon="sap-icon://refresh" press="onRefreshSkills"/>
+                            </HBox>
+                            <Table id="skillTable" items="{/Skill}">
+                                <columns>
+                                    <Column id="skillEmployeeIdColumn"><Text id="skillEmployeeIdHeader" text="Employee ID"/></Column>
+                                    <Column id="skillMgmtNameColumn"><Text id="skillMgmtNameHeader" text="Name"/></Column>
+                                    <Column id="skillMgmtLevelColumn"><Text id="skillMgmtLevelHeader" text="Level"/></Column>
+                                    <Column id="skillCategoryColumn"><Text id="skillCategoryHeader" text="Category"/></Column>
+                                    <Column id="skillEmployeeColumn"><Text id="skillEmployeeHeader" text="Employee Name"/></Column>
+                                    <Column id="skillActionsColumn"><Text id="skillActionsHeader" text="Actions"/></Column>
+                                </columns>
+                                <items>
+                                    <ColumnListItem id="skillMgmtListItem">
+                                        <cells>
+                                            <Text id="skillEmployeeIdText" text="{employee_ID}"/>
+                                            <Text id="skillMgmtNameText" text="{name}"/>
+                                            <Text id="skillMgmtLevelText" text="{level}"/>
+                                            <Text id="skillCategoryText" text="{category}"/>
+                                            <Text id="skillEmployeeNameText" text="{employee/name}"/>
+                                            <HBox id="skillActionsBox">
+                                                <Button id="editSkillBtn" icon="sap-icon://edit" press="onEditSkill" type="Transparent"/>
+                                                <Button id="deleteSkillBtn" icon="sap-icon://delete" press="onDeleteSkill" type="Transparent"/>
+                                            </HBox>
+                                        </cells>
+                                    </ColumnListItem>
+                                </items>
+                            </Table>
+                        </VBox>
+                    </content>
+                </Panel>
+
+                <!-- Training Recommendation Management -->
+                <Panel id="trainingRecommendationPanel" headerText="Training Recommendation Management" visible="false" class="sapUiMediumMargin">
+                    <content>
+                        <VBox id="trainingManagementVBox">
+                            <HBox id="trainingButtonsHBox" class="sapUiSmallMargin">
+                                <Button id="addTrainingBtn" text="Add Training" icon="sap-icon://add" press="onAddTraining" type="Emphasized"/>
+                                <Button id="refreshTrainingBtn" text="Refresh" icon="sap-icon://refresh" press="onRefreshTrainings"/>
+                            </HBox>
+                            <Table id="trainingTable" items="{/TrainingRecommendation}">
+                                <columns>
+                                    <Column id="trainingIdColumn"><Text id="trainingIdHeader" text="ID"/></Column>
+                                    <Column id="trainingCourseColumn"><Text id="trainingCourseHeader" text="Course Name"/></Column>
+                                    <Column id="trainingPlatformColumn"><Text id="trainingPlatformHeader" text="Platform"/></Column>
+                                    <Column id="trainingLinkColumn"><Text id="trainingLinkHeader" text="Link"/></Column>
+                                    <Column id="trainingSkillColumn"><Text id="trainingSkillHeader" text="Skill Name"/></Column>
+                                    <Column id="trainingActionsColumn"><Text id="trainingActionsHeader" text="Actions"/></Column>
+                                </columns>
+                                <items>
+                                    <ColumnListItem id="trainingListItem">
+                                        <cells>
+                                            <Text id="trainingIdText" text="{ID}"/>
+                                            <Text id="trainingCourseText" text="{courseName}"/>
+                                            <Text id="trainingPlatformText" text="{platform}"/>
+                                            <Link id="trainingLinkControl" text="{link}" href="{link}" target="_blank"/>
+                                            <Text id="trainingSkillText" text="{skillName}"/>
+                                            <HBox id="trainingActionsBox">
+                                                <Button id="editTrainingBtn" icon="sap-icon://edit" press="onEditTraining" type="Transparent"/>
+                                                <Button id="deleteTrainingBtn" icon="sap-icon://delete" press="onDeleteTraining" type="Transparent"/>
+                                            </HBox>
+                                        </cells>
+                                    </ColumnListItem>
+                                </items>
+                            </Table>
+                        </VBox>
+                    </content>
+                </Panel>
+
+                <!-- Suggested Course Management -->
+                <Panel id="suggestedCoursePanel" headerText="Suggested Course Management" visible="false" class="sapUiMediumMargin">
+                    <content>
+                        <VBox id="suggestedCourseManagementVBox">
+                            <HBox id="suggestedCourseButtonsHBox" class="sapUiSmallMargin">
+                                <Button id="addSuggestedCourseBtn" text="Add Suggested Course" icon="sap-icon://add" press="onAddSuggestedCourse" type="Emphasized"/>
+                                <Button id="refreshSuggestedCourseBtn" text="Refresh" icon="sap-icon://refresh" press="onRefreshSuggestedCourses"/>
+                            </HBox>
+                            <Table id="suggestedCourseTable" items="{/SuggestedCourse}" mode="SingleSelect">
+                                <columns>
+                                    <Column id="suggestedCourseIdColumn"><Text id="suggestedCourseIdHeader" text="ID"/></Column>
+                                    <Column id="suggestedCourseCourseIdColumn"><Text id="suggestedCourseCourseIdHeader" text="Course ID"/></Column>
+                                    <Column id="suggestedCourseEmployeeIdColumn"><Text id="suggestedCourseEmployeeIdHeader" text="Employee ID"/></Column>
+                                    <Column id="suggestedCourseEmployeeNameColumn"><Text id="suggestedCourseEmployeeNameHeader" text="Employee Name"/></Column>
+                                    <Column id="suggestedCourseScoreColumn"><Text id="suggestedCourseScoreHeader" text="Score Gained"/></Column>
+                                    <Column id="suggestedCourseCompleteColumn" width="4rem"><Text id="suggestedCourseCompleteHeader" text="Complete"/></Column>
+                                    <Column id="suggestedCourseUpdateColumn" width="3rem"><Text id="suggestedCourseUpdateHeader" text="Update"/></Column>
+                                    <Column id="suggestedCourseDeleteColumn" width="3rem"><Text id="suggestedCourseDeleteHeader" text="Delete"/></Column>
+                                </columns>
+                                <items>
+                                    <ColumnListItem id="suggestedCourseListItem">
+                                        <cells>
+                                            <Text id="suggestedCourseIdText" text="{ID}"/>
+                                            <Text id="suggestedCourseCourseIdText" text="{course_ID}"/>
+                                            <Text id="suggestedCourseEmployeeIdText" text="{employee_ID}"/>
+                                            <Text id="suggestedCourseEmployeeNameText" text="{employee/name}"/>
+                                            <Text id="suggestedCourseScoreText"
+                                                  text="{path: 'completionScore', formatter: '.formatCompletionScore'}"/>
+                                            <!-- Complete/Incomplete Column -->
+                                            <Button id="toggleCompletionBtn"
+                                                    icon="{path: 'isCompleted', formatter: '.formatCompletionIcon'}"
+                                                    press="onToggleCompletion"
+                                                    type="{path: 'isCompleted', formatter: '.formatCompletionButtonType'}"
+                                                    tooltip="{path: 'isCompleted', formatter: '.formatCompletionTooltip'}"
+                                                    width="3rem"/>
+
+                                            <!-- Update Column -->
+                                            <Button id="editSuggestedCourseBtn"
+                                                    icon="sap-icon://edit"
+                                                    press="onEditSuggestedCourse"
+                                                    type="Transparent"
+                                                    tooltip="Edit Course"
+                                                    width="2.5rem"/>
+
+                                            <!-- Delete Column -->
+                                            <Button id="deleteSuggestedCourseBtn"
+                                                    icon="sap-icon://delete"
+                                                    press="onDeleteSuggestedCourse"
+                                                    type="Transparent"
+                                                    tooltip="Delete Course"
+                                                    width="2.5rem"/>
+                                        </cells>
+                                    </ColumnListItem>
+                                </items>
+                            </Table>
+                        </VBox>
+                    </content>
+                </Panel>
+
+            </VBox>
+        </content>
+                <footer>
+            <Bar id="DataManagementFooter">
+                <contentMiddle>
+                    <Text text="© 2025 AI Skill Gap Analyzer - Powered by Generative AI" id="DatafooterText"/>
+                </contentMiddle>
+            </Bar>
+        </footer>
+    </Page>
+</mvc:View>

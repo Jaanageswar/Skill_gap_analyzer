@@ -1,0 +1,104 @@
+### Test Enhanced AI with Priority System for Training Recommendations
+
+### 1. Check current Training Recommendations (before AI suggestions)
+GET http://localhost:4004/odata/v4/employee/TrainingRecommendation
+Accept: application/json
+
+###
+
+### 2. Check current Suggested Courses for Employee 101 (before AI)
+GET http://localhost:4004/odata/v4/employee/SuggestedCourse?$filter=employee_ID eq 101&$expand=course
+Accept: application/json
+
+###
+
+### 3. Check Employee 101 details and skills
+GET http://localhost:4004/odata/v4/employee/Employee(101)?$expand=skills
+Accept: application/json
+
+###
+
+### 4. Test the enhanced AI function (this will now prioritize existing Training Recommendations first)
+### The AI will:
+### - PRIORITY 1: Use existing Training Recommendations that match AI suggestions
+### - PRIORITY 2: Create new Training Recommendations for AI-suggested courses not in database
+### - Add all to Suggested Courses table with proper course_ID and employee_ID
+
+### Note: This is a simulation - in real usage, this would be called from the frontend
+### The AI will process recommendations and automatically handle both priorities
+
+###
+
+### 5. Use our new backend function to add existing Training Recommendations
+### This demonstrates PRIORITY 1 - using existing data first
+POST http://localhost:4004/odata/v4/employee/addTrainingRecommendationsToSuggestedCourses
+Content-Type: application/json
+Accept: application/json
+
+{
+  "employeeID": 101,
+  "skillName": "JavaScript"
+}
+
+###
+
+### 6. Check Suggested Courses for Employee 101 after adding existing recommendations
+GET http://localhost:4004/odata/v4/employee/SuggestedCourse?$filter=employee_ID eq 101&$expand=course
+Accept: application/json
+
+###
+
+### 7. Manually create a new Training Recommendation (simulating what AI would do for PRIORITY 2)
+POST http://localhost:4004/odata/v4/employee/TrainingRecommendation
+Content-Type: application/json
+Accept: application/json
+
+{
+  "ID": 450,
+  "courseName": "AI-Suggested Advanced React Hooks",
+  "platform": "AI Learning Platform",
+  "link": "https://ai-suggested-course.com/react-hooks",
+  "skillName": "React"
+}
+
+###
+
+### 8. Add the new AI-suggested course to Suggested Courses (simulating PRIORITY 2)
+POST http://localhost:4004/odata/v4/employee/SuggestedCourse
+Content-Type: application/json
+Accept: application/json
+
+{
+  "course_ID": 450,
+  "employee_ID": 101
+}
+
+###
+
+### 9. Check final state - Training Recommendations (should include new AI-suggested course)
+GET http://localhost:4004/odata/v4/employee/TrainingRecommendation?$orderby=ID desc
+Accept: application/json
+
+###
+
+### 10. Check final state - Suggested Courses for Employee 101 (should include both existing and new)
+GET http://localhost:4004/odata/v4/employee/SuggestedCourse?$filter=employee_ID eq 101&$expand=course&$orderby=ID desc
+Accept: application/json
+
+###
+
+### 11. Test with different employee and skill
+POST http://localhost:4004/odata/v4/employee/addTrainingRecommendationsToSuggestedCourses
+Content-Type: application/json
+Accept: application/json
+
+{
+  "employeeID": 102,
+  "skillName": "Python"
+}
+
+###
+
+### 12. Check results for Employee 102
+GET http://localhost:4004/odata/v4/employee/SuggestedCourse?$filter=employee_ID eq 102&$expand=course
+Accept: application/json

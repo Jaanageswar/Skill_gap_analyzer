@@ -1,0 +1,37 @@
+{
+  "name": "Skill_gap_analyzer",
+  "version": "1.0.0",
+  "description": "A simple CAP project.",
+  "scripts": {
+    "start": "cds serve",
+    "watch": "cds watch",
+    "build": "cds build",
+    "deploy": "cds deploy"
+  },
+  "dependencies": {
+    "@sap/cds": "^8.9.5",
+    "dotenv": "^17.2.1",
+    "node-fetch": "^2.7.0"
+  },
+  "devDependencies": {
+    "@cap-js/sqlite": "^1"
+  },
+  "cds": {
+    "requires": {
+      "db": {
+        "kind": "sqlite",
+        "credentials": {
+          "url": "db.sqlite"
+        }
+      },
+      "[production]": {
+        "auth": "xsuaa"
+      }
+    },
+    "folders": {
+      "db": "db/",
+      "srv": "srv/",
+      "app": "app/"
+    }
+  }
+}

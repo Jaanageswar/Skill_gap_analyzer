@@ -1,0 +1,129 @@
+### Test Course Completion Tracking and Performance Score Updates
+
+### 1. Check current SuggestedCourses with completion status
+GET http://localhost:4004/odata/v4/employee/SuggestedCourse?$expand=course,employee&$orderby=ID
+Accept: application/json
+
+###
+
+### 2. Check current Employee performance scores (before completion)
+GET http://localhost:4004/odata/v4/employee/Employee?$select=ID,name,performanceScore&$orderby=ID
+Accept: application/json
+
+###
+
+### 3. Check Employee 101's skills and suggested courses
+GET http://localhost:4004/odata/v4/employee/Employee(101)?$expand=skills,suggestedCourses($expand=course)
+Accept: application/json
+
+###
+
+### 4. Mark course as completed for Employee 101 (SuggestedCourse ID 201)
+### This should increase performance score based on our algorithm
+POST http://localhost:4004/odata/v4/employee/markCourseCompleted
+Content-Type: application/json
+Accept: application/json
+
+{
+  "suggestedCourseID": 201
+}
+
+###
+
+### 5. Check Employee 101 after course completion (performance score should increase)
+GET http://localhost:4004/odata/v4/employee/Employee(101)?$expand=skills,suggestedCourses($expand=course)
+Accept: application/json
+
+###
+
+### 6. Check the completed SuggestedCourse record (should show completion details)
+GET http://localhost:4004/odata/v4/employee/SuggestedCourse(201)?$expand=course,employee
+Accept: application/json
+
+###
+
+### 7. Try to mark the same course as completed again (should fail)
+POST http://localhost:4004/odata/v4/employee/markCourseCompleted
+Content-Type: application/json
+Accept: application/json
+
+{
+  "suggestedCourseID": 201
+}
+
+###
+
+### 8. Mark another course as completed for Employee 103 (SuggestedCourse ID 203)
+POST http://localhost:4004/odata/v4/employee/markCourseCompleted
+Content-Type: application/json
+Accept: application/json
+
+{
+  "suggestedCourseID": 203
+}
+
+###
+
+### 9. Check Employee 103 after course completion
+GET http://localhost:4004/odata/v4/employee/Employee(103)?$expand=skills,suggestedCourses($expand=course)
+Accept: application/json
+
+###
+
+### 10. Check all completed courses across all employees
+GET http://localhost:4004/odata/v4/employee/SuggestedCourse?$filter=isCompleted eq true&$expand=course,employee&$orderby=completedAt desc
+Accept: application/json
+
+###
+
+### 11. Check performance score changes - compare with initial scores
+GET http://localhost:4004/odata/v4/employee/Employee?$select=ID,name,performanceScore&$orderby=performanceScore desc
+Accept: application/json
+
+###
+
+### 12. Test with invalid SuggestedCourse ID (should fail gracefully)
+POST http://localhost:4004/odata/v4/employee/markCourseCompleted
+Content-Type: application/json
+Accept: application/json
+
+{
+  "suggestedCourseID": 9999
+}
+
+###
+
+### 13. Create a new SuggestedCourse and immediately mark it as completed
+POST http://localhost:4004/odata/v4/employee/SuggestedCourse
+Content-Type: application/json
+Accept: application/json
+
+{
+  "ID": 250,
+  "course_ID": 401,
+  "employee_ID": 105,
+  "isCompleted": false
+}
+
+###
+
+### 14. Mark the newly created course as completed
+POST http://localhost:4004/odata/v4/employee/markCourseCompleted
+Content-Type: application/json
+Accept: application/json
+
+{
+  "suggestedCourseID": 250
+}
+
+###
+
+### 15. Check Employee 105 after completion
+GET http://localhost:4004/odata/v4/employee/Employee(105)?$expand=skills,suggestedCourses($expand=course)
+Accept: application/json
+
+###
+
+### 16. Check completion statistics - count completed vs pending courses
+GET http://localhost:4004/odata/v4/employee/SuggestedCourse?$apply=groupby((isCompleted),aggregate($count as count))
+Accept: application/json

@@ -1,0 +1,39 @@
+ID,name,level,category,employee_ID,createdAt,createdBy,modifiedAt,modifiedBy
+301,JavaScript,2,Technical,101,2024-01-15T10:30:00Z,system,2024-01-15T10:30:00Z,system
+302,Communication,1,Soft Skills,101,2024-01-15T10:31:00Z,system,2024-01-15T10:31:00Z,system
+303,Python,1,Technical,101,2024-01-15T10:32:00Z,system,2024-01-15T10:32:00Z,system
+304,Python,5,Technical,102,2024-01-16T10:00:00Z,system,2024-01-16T10:00:00Z,system
+305,Data Analysis,5,Domain Knowledge,102,2024-01-16T10:01:00Z,system,2024-01-16T10:01:00Z,system
+306,SQL,5,Technical,102,2024-01-16T10:02:00Z,system,2024-01-16T10:02:00Z,system
+307,Figma,3,Technical,103,2024-01-17T11:45:00Z,system,2024-01-17T11:45:00Z,system
+308,User Research,2,Domain Knowledge,103,2024-01-17T11:46:00Z,system,2024-01-17T11:46:00Z,system
+309,Communication,1,Soft Skills,103,2024-01-17T11:47:00Z,system,2024-01-17T11:47:00Z,system
+310,Docker,1,Technical,104,2024-01-18T14:50:00Z,system,2024-01-18T14:50:00Z,system
+311,Leadership,1,Soft Skills,104,2024-01-18T14:51:00Z,system,2024-01-18T14:51:00Z,system
+312,Python,1,Technical,104,2024-01-18T14:52:00Z,system,2024-01-18T14:52:00Z,system
+313,Product Strategy,5,Domain Knowledge,105,2024-01-19T09:15:00Z,system,2024-01-19T09:15:00Z,system
+314,Team Management,5,Soft Skills,105,2024-01-19T09:16:00Z,system,2024-01-19T09:16:00Z,system
+315,Leadership,5,Soft Skills,105,2024-01-19T09:17:00Z,system,2024-01-19T09:17:00Z,system
+316,Node.js,3,Technical,106,2024-01-20T13:40:00Z,system,2024-01-20T13:40:00Z,system
+317,API Design,2,Technical,106,2024-01-20T13:41:00Z,system,2024-01-20T13:41:00Z,system
+318,JavaScript,2,Technical,106,2024-01-20T13:42:00Z,system,2024-01-20T13:42:00Z,system
+319,React,1,Technical,107,2024-01-21T17:00:00Z,system,2024-01-21T17:00:00Z,system
+320,JavaScript,1,Technical,107,2024-01-21T17:01:00Z,system,2024-01-21T17:01:00Z,system
+321,Problem Solving,1,Soft Skills,107,2024-01-21T17:02:00Z,system,2024-01-21T17:02:00Z,system
+322,SQL,4,Technical,108,2024-01-22T11:15:00Z,system,2024-01-22T11:15:00Z,system
+323,Database Design,3,Technical,108,2024-01-22T11:16:00Z,system,2024-01-22T11:16:00Z,system
+324,Testing,2,Technical,109,2024-01-23T12:30:00Z,system,2024-01-23T12:30:00Z,system
+325,Quality Assurance,3,Domain Knowledge,109,2024-01-23T12:31:00Z,system,2024-01-23T12:31:00Z,system
+326,System Design,4,Technical,110,2024-01-24T09:45:00Z,system,2024-01-24T09:45:00Z,system
+327,Architecture,4,Technical,110,2024-01-24T09:46:00Z,system,2024-01-24T09:46:00Z,system
+328,Business Analysis,2,Domain Knowledge,111,2024-01-25T15:50:00Z,system,2024-01-25T15:50:00Z,system
+329,Requirements Gathering,1,Domain Knowledge,111,2024-01-25T15:51:00Z,system,2024-01-25T15:51:00Z,system
+330,Security,3,Technical,112,2024-01-26T12:10:00Z,system,2024-01-26T12:10:00Z,system
+331,Cybersecurity,3,Technical,112,2024-01-26T12:11:00Z,system,2024-01-26T12:11:00Z,system
+332,Mobile Development,2,Technical,113,2024-01-27T15:25:00Z,system,2024-01-27T15:25:00Z,system
+333,iOS Development,1,Technical,113,2024-01-27T15:26:00Z,system,2024-01-27T15:26:00Z,system
+334,Cloud Computing,5,Technical,114,2024-01-28T09:00:00Z,system,2024-01-28T09:00:00Z,system
+335,AWS,5,Technical,114,2024-01-28T09:01:00Z,system,2024-01-28T09:01:00Z,system
+336,DevOps,5,Technical,114,2024-01-28T09:02:00Z,system,2024-01-28T09:02:00Z,system
+337,Agile Methodologies,3,Domain Knowledge,115,2024-01-29T13:55:00Z,system,2024-01-29T13:55:00Z,system
+338,Scrum,4,Domain Knowledge,115,2024-01-29T13:56:00Z,system,2024-01-29T13:56:00Z,system

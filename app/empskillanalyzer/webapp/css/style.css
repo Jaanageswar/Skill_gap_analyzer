@@ -1,0 +1,1667 @@
+/* =======================================
+   AI Skill Gap Analyzer - style.css
+   ======================================= */
+
+/* Base Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  
+  /* General Body Styling */
+  html, body {
+    font-family: "Segoe UI", sans-serif;
+    background-color: #f4f6f8;
+    color: #2c3e50;
+  }
+  
+  /* =======================
+     Header
+     ======================= */
+  #homeHeader {
+    background-color: #ffffff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    padding: 1rem 0;
+  }
+  
+  #homeTitle {
+    font-size: 1.75rem;
+    font-weight: 600;
+    color: #34495e;
+    text-align: center;
+  }
+  
+  /* =======================
+     Welcome Section
+     ======================= */
+  #welcomeSection {
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 2rem 1rem;
+    margin: 2rem auto;
+    max-width: 800px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.04);
+  }
+  
+  #aiIcon {
+    color: #5a67d8;
+    margin-bottom: 1rem;
+  }
+  
+  #welcomeTitle {
+    font-size: 1.4rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+  }
+  
+  #welcomeText {
+    font-size: 1rem;
+    color: #555;
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.6;
+  }
+  
+  /* =======================
+     Action Buttons
+     ======================= */
+  #actionButtons {
+    margin: 2rem 0;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  #analyzeSkillsBtn,
+  #manageDataBtn {
+    padding: 0.8rem 1.8rem;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 8px;
+    min-width: 220px;
+    transition: all 0.3s ease-in-out;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.05);
+  }
+  
+  #analyzeSkillsBtn:hover,
+  #manageDataBtn:hover {
+    transform: translateY(-3px);
+  }
+  
+  #analyzeSkillsBtn {
+    background-color: #667eea;
+    color: white;
+    border: none;
+  }
+  
+  #analyzeSkillsBtn:hover {
+    background-color: #5a67d8;
+  }
+  
+  #manageDataBtn {
+    background-color: white;
+    color: #667eea;
+    border: 2px solid #667eea;
+  }
+  
+  #manageDataBtn:hover {
+    background-color: #667eea;
+    color: white;
+  }
+  
+  /* =======================
+     Features Section
+     ======================= */
+  #featuresSection {
+    background-color: #ffffff;
+    padding: 2rem 1rem;
+    border-radius: 10px;
+    margin: 2rem auto;
+    max-width: 1000px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+  }
+  
+  #featuresTitle {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 2rem;
+    color: #2d3748;
+  }
+  
+  #featureCards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    justify-content: center;
+  }
+  
+  #featureCard1,
+  #featureCard2,
+  #featureCard3 {
+    background-color: #f9fafc;
+    padding: 1.5rem;
+    width: 240px;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.03);
+    transition: transform 0.3s ease;
+  }
+  
+  #featureCard1:hover,
+  #featureCard2:hover,
+  #featureCard3:hover {
+    transform: translateY(-5px);
+  }
+  
+  /* Feature Icons */
+  #featureIcon1 {
+    color: #667eea;
+    margin-bottom: 0.8rem;
+  }
+  #featureIcon2 {
+    color: #6b46c1;
+    margin-bottom: 0.8rem;
+  }
+  #featureIcon3 {
+    color: #38a169;
+    margin-bottom: 0.8rem;
+  }
+  
+  #featureText1,
+  #featureText2,
+  #featureText3 {
+    font-size: 1rem;
+    font-weight: 500;
+    color: #333;
+  }
+  
+  /* =======================
+     Footer
+     ======================= */
+  #homeFooter {
+    background-color: #ffffff;
+    padding: 1rem 0;
+    text-align: center;
+    border-top: 1px solid #ddd;
+    margin-top: 3rem;
+  }
+  
+  #footerText {
+    font-size: 0.9rem;
+    color: #888;
+  }
+  
+  /* =======================
+     Responsive Design
+     ======================= */
+  @media (max-width: 768px) {
+    #featureCards {
+      flex-direction: column;
+      align-items: center;
+    }
+  
+    #analyzeSkillsBtn,
+    #manageDataBtn {
+      width: 90%;
+      max-width: 300px;
+    }
+  
+    #welcomeSection,
+    #featuresSection {
+      margin: 1rem;
+      padding: 1.5rem;
+    }
+  }
+
+/* Center and style the home page header title */
+#container-skill\.analyzer\.empskillanalyzer---Home--homeTitle {
+    text-align: center;
+    color: black;
+    width: 100%;
+    font-size: 24px;
+    font-weight: bold;
+  }
+
+/* Main welcome section container */
+#container-skill\.analyzer\.empskillanalyzer---Home--welcomeSection {
+    background: linear-gradient(to right, #f4f6fa, #e3edf7);
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    margin: 2rem;
+    text-align: center;
+    transition: all 0.3s ease;
+  }
+  
+  /* AI icon style */
+  #container-skill\.analyzer\.empskillanalyzer---Home--aiIcon {
+    font-size: 4rem !important;
+    color: #0b74de; /* SAP primary blue */
+    margin-bottom: 1rem;
+    animation: pulse 1.5s infinite;
+  }
+  
+  /* Welcome title style */
+  #container-skill\.analyzer\.empskillanalyzer---Home--welcomeTitle-inner {
+    font-size: 2rem;
+    font-weight: 600;
+    color: #1a1a1a;
+    margin-bottom: 0.5rem;
+  }
+  
+  /* Welcome text style */
+  #container-skill\.analyzer\.empskillanalyzer---Home--welcomeText {
+    font-size: 1.1rem;
+    color: #444;
+    line-height: 1.6;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  
+  /* Animation for AI icon */
+  @keyframes pulse {
+    0% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.1); opacity: 0.7; }
+    100% { transform: scale(1); opacity: 1; }
+  }
+
+  /* Space above and below the button container */
+#container-skill\.analyzer\.empskillanalyzer---Home--actionButtons {
+    margin-top: 2rem;    /* Space above the buttons */
+    margin-bottom: 2rem; /* Space below the buttons */
+    display: flex;
+    gap: 1.5rem;          /* Space between buttons */
+    justify-content: center;
+    flex-wrap: wrap;
+    background: none;
+}
+
+#container-skill\.analyzer\.empskillanalyzer---Home--actionButtons .sapMBtn:hover {
+    color: #ffffff !important;                /* White text */
+    transform: translateY(-3px) scale(1.03);  /* Smooth lift and scale */
+    box-shadow: 0 6px 15px rgba(0, 122, 204, 0.3); /* Blue glow shadow */
+    cursor: pointer;
+
+  }
+
+  /* Ensure the outer flex container is centered */
+#__data7 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin-top: 2rem; /* optional spacing */
+  }
+  
+  /* Style the title */
+  #container-skill\.analyzer\.empskillanalyzer---Home--featuresTitle {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #0a3d62;
+    position: relative;
+    text-align: center;
+  }
+  
+  /* Optional hover underline effect */
+  #container-skill\.analyzer\.empskillanalyzer---Home--featuresTitle::after {
+    content: '';
+    display: block;
+    width: 0;
+    height: 3px;
+    background: #0a3d62;
+    transition: width 0.4s ease;
+    margin: 0 auto;
+    border-radius: 2px;
+  }
+
+
+/* Container Flex Wrapping + Center */
+#container-skill\.analyzer\.empskillanalyzer---Home--featureCards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 32px;
+    padding: 20px;
+}
+
+/* Each Card Styling */
+#container-skill\.analyzer\.empskillanalyzer---Home--featureCard1,
+#container-skill\.analyzer\.empskillanalyzer---Home--featureCard2,
+#container-skill\.analyzer\.empskillanalyzer---Home--featureCard3 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    width: 240px;
+    padding: 20px;
+    background: #f9f9f9;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+/* Icon Styling */
+#container-skill\.analyzer\.empskillanalyzer---Home--featureIcon1,
+#container-skill\.analyzer\.empskillanalyzer---Home--featureIcon2,
+#container-skill\.analyzer\.empskillanalyzer---Home--featureIcon3 {
+    font-size: 32px;
+    color: #0070f2;
+    margin-bottom: 12px;
+}
+
+/* Text Styling */
+#container-skill\.analyzer\.empskillanalyzer---Home--featureText1,
+#container-skill\.analyzer\.empskillanalyzer---Home--featureText2,
+#container-skill\.analyzer\.empskillanalyzer---Home--featureText3 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #333;
+    text-align: center !important;
+    line-height: 1.4;
+    max-width: 100%;
+}
+
+.centeredTitle {
+    text-align: center;
+    width: 100%;
+    display: block;
+}
+
+/* Centering Titles */
+.centeredTitle {
+    text-align: center;
+    width: 100%;
+    display: block;
+}
+
+/* Optional: uniform margin for all panels */
+.sapUiMediumMargin {
+    margin: 1rem 0;
+}
+
+/* Optional: style for headers within Bars */
+.customHeaderTitle {
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-align: center;
+    width: 100%;
+}
+
+/* Specific fix for Data Management title */
+#container-skill\\.analyzer\\.empskillanalyzer---DataManagement--dataManagementTitle {
+    text-align: center !important;
+    width: 100% !important;
+}
+/*_______________________________________________________*/
+/* Enhanced card hover effect */
+#container-skill\.analyzer\.empskillanalyzer---Home--featureCard1,
+#container-skill\.analyzer\.empskillanalyzer---Home--featureCard2,
+#container-skill\.analyzer\.empskillanalyzer---Home--featureCard3 {
+    transition: box-shadow 0.35s cubic-bezier(0.22,0.61,0.36,1), transform 0.22s;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+}
+#container-skill\.analyzer\.empskillanalyzer---Home--featureCard1:hover,
+#container-skill\.analyzer\.empskillanalyzer---Home--featureCard2:hover,
+#container-skill\.analyzer\.empskillanalyzer---Home--featureCard3:hover {
+    box-shadow: 0 8px 24px rgba(52, 64, 139, 0.16);
+    transform: translateY(-8px) scale(1.03);
+    background: linear-gradient(110deg, #e3edf7 60%, #f4f6fa 100%);
+}
+
+@media (max-width: 480px) {
+  #container-skill\.analyzer\.empskillanalyzer---Home--homeTitle,
+  #container-skill\.analyzer\.empskillanalyzer---Home--featuresTitle {
+      font-size: 1.25rem;
+  }
+  #container-skill\.analyzer\.empskillanalyzer---Home--welcomeSection,
+  #container-skill\.analyzer\.empskillanalyzer---Home--featuresSection {
+      margin: 0.5rem;
+      padding: 0.8rem;
+  }
+  #container-skill\.analyzer\.empskillanalyzer---Home--featureCards {
+      gap: 0.8rem;
+      padding: 0;
+  }
+}
+
+#analyzeSkillsBtn,
+#manageDataBtn {
+    outline: none;
+    box-shadow: 0 2px 8px rgba(52, 79, 235, 0.07);
+    letter-spacing: 0.01em;
+}
+#analyzeSkillsBtn:focus,
+#manageDataBtn:focus {
+    outline: 2px solid #5a67d8;
+    outline-offset: 4px;
+}
+/* Add pressed feedback */
+#analyzeSkillsBtn:active,
+#manageDataBtn:active {
+    transform: translateY(1px) scale(0.98);
+    box-shadow: 0 1px 4px rgba(0,0,0,0.07);
+}
+
+@media (max-width: 480px) {
+  #container-skill\.analyzer\.empskillanalyzer---Home--homeTitle,
+  #container-skill\.analyzer\.empskillanalyzer---Home--featuresTitle {
+      font-size: 1.25rem;
+  }
+  #container-skill\.analyzer\.empskillanalyzer---Home--welcomeSection,
+  #container-skill\.analyzer\.empskillanalyzer---Home--featuresSection {
+      margin: 0.5rem;
+      padding: 0.8rem;
+  }
+  #container-skill\.analyzer\.empskillanalyzer---Home--featureCards {
+      gap: 0.8rem;
+      padding: 0;
+  }
+}
+
+#homeHeader {
+  background: linear-gradient(93deg, #dce8ff 0%, #f4f6f8 100%);
+  box-shadow: 0 4px 16px rgba(36, 67, 247, 0.04);
+}
+
+#homeFooter {
+  border-top: 2px solid #dee2eb;
+  margin-top: 2.5rem;
+  background: #ffffff;
+}
+#footerText {
+  color: #64748B;
+  font-weight: 500;
+  opacity: 0.92;
+}
+
+#container-skill\.analyzer\.empskillanalyzer---Home--aiIcon {
+  filter: drop-shadow(0 0 18px #5a67d8);
+  animation: pulseShadow 1.5s infinite;
+}
+@keyframes pulseShadow {
+  0% { filter: drop-shadow(0 0 5px #5a67d8);}
+  50% { filter: drop-shadow(0 0 28px #667eea);}
+  100% { filter: drop-shadow(0 0 5px #5a67d8);}
+}
+#container-skill\.analyzer\.empskillanalyzer---Home--featuresTitle {
+  position: relative;
+}
+#container-skill\.analyzer\.empskillanalyzer---Home--featuresTitle::after {
+  content: "";
+  display: block;
+  margin: 0.6rem auto 0 auto;
+  width: 45px;
+  height: 3px;
+  background-color: #5a67d8;
+  border-radius: 2px;
+  transition: width 0.2s;
+}
+
+/* ------------------------------------------------------------- */
+
+/* ======== Page Header and Title ======== */
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--dataManagementHeader {
+  background: linear-gradient(91deg, #e3edf7 60%, #f4f6f8 100%);
+  box-shadow: 0 3px 18px rgba(36, 67, 247, 0.058);
+}
+
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--dataManagementTitle-inner {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #34495e;
+  text-align: center;
+  letter-spacing: 0.012em;
+  padding: 0.4rem 0 0.2rem 0;
+  display: block;
+}
+
+/* ======== Entity Selection Panel ======== */
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--entitySelectionPanel {
+  background: #ffffff;
+  padding: 1.5rem 0.5rem 1rem 0.5rem;
+  border-radius: 13px;
+  box-shadow: 0 3px 14px rgba(86, 142, 204, 0.11);
+  margin-bottom: 2.2rem;
+  margin-top: 1.5rem;
+}
+
+/* ======== Entity Selection Buttons ======== */
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--entityButtons button {
+  background: #e6edfa;
+  color: #4a5c83;
+  border: 1.3px solid #bbd3f7;
+  border-radius: 9px;
+  font-weight: 600;
+  min-width: 140px;
+  padding: 0.56rem 1.3rem;
+  margin-right: 0.8rem;
+  margin-bottom: 0.7rem;
+  transition: 
+    background 0.34s cubic-bezier(.22,.61,.36,1),
+    color 0.23s,
+    border 0.22s,
+    box-shadow 0.23s,
+    transform 0.13s;
+  box-shadow: 0 2px 10px rgba(44, 94, 164, 0.08);
+  cursor: pointer;
+}
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--entityButtons button:hover,
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--entityButtons button:focus,
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--entityButtons button.sapMBtnActive {
+  background: linear-gradient(91deg, #3b82f6 55%, #a7c7fc 95%);
+  color: #fff;
+  border-color: #3783ee;
+  box-shadow: 0 7px 26px rgba(44,94,164,0.19);
+  transform: translateY(-2.5px) scale(1.027);
+  outline: none;
+}
+
+/* ======== Panel Cards ======== */
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--employeePanel,
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--skillPanel,
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--trainingRecommendationPanel,
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--suggestedCoursePanel {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 3px 24px rgba(45, 57, 99, 0.09), 0 1.5px 9px rgba(44,90,164,0.05);
+  margin: 2rem auto 2.2rem auto;
+  max-width: 1100px;
+  padding: 2.2rem 2.5rem 1.6rem 2.5rem;
+  transition: box-shadow 0.28s cubic-bezier(0.22,0.61,0.36,1);
+}
+
+/* Nice animation on panel show/hide (optional for transitions if in use) */
+[data-panel-anim="show"] {
+  animation: cardPanelFade 0.55s cubic-bezier(.22,.68,.62,1.1) both;
+}
+@keyframes cardPanelFade {
+  from { opacity:0; transform: translateY(20px) scale(0.97); filter: blur(3.5px);}
+  to   { opacity:1; transform: none; filter: none;}
+}
+
+/* ======== Panel Title/Header ======== */
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--employeePanel-header,
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--skillPanel-header,
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--suggestedCoursePanel-header,
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--trainingRecommendationPanel-header {
+  font-size: 1.34rem;
+  font-weight: 700;
+  color: #214a7f;
+  margin-bottom: 1.9rem;
+  border-left: 5px solid #3b82f6;
+  padding-left: 1.09rem;
+  background: linear-gradient(89deg,rgba(184,221,255,0.12),rgba(235,246,255,0.025));
+}
+
+/* ======== Table Improvements ======= */
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--employeeTable-listUl {
+  background: #f7fafd !important;
+  border-radius: 1.01rem !important;
+  box-shadow: 0 2px 12px rgba(44,90,164,0.07);
+  overflow: hidden;
+  margin-bottom: 1.5rem;
+}
+
+.sapMTableRow, .sapMLIB {
+  border-bottom: 1px solid #e4e9f0 !important;
+  transition: background 0.18s;
+}
+.sapMTableRow:hover, .sapMLIB:hover {
+  background: #e9f2fd !important;
+}
+
+/* ======== Skills Search Panel improvements ======== */
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--employeeSkillSearchPanel {
+  background: #f8fbff;
+  border-radius: 10px;
+  margin-bottom: 1.8rem;
+  box-shadow: 0 2px 8px rgba(140,190,248,0.09);
+  padding: 1.1rem 2rem 0.4rem 2rem;
+}
+
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--employeeIdSearchLabel-bdi {
+  color: #2d4a80;
+  font-weight: 500;
+  letter-spacing: .006em;
+}
+
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--employeeSkillSearchInput-inner {
+  border-radius: 8px !important;
+  background: #f5f8fc !important;
+  border: 1.3px solid #cbe1fa !important;
+  transition: border-color 0.19s;
+  padding: 0.38rem 1.07rem;
+}
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--employeeSkillSearchInput-inner:focus {
+  border-color: #3b82f6 !important;
+  background: #e8f1fc !important;
+}
+
+/* ======== Action Buttons (Add, Refresh) ======= */
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--addEmployeeBtn-inner,
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--refreshEmployeeBtn-inner {
+  background: linear-gradient(91deg, #3b82f6 37%, #a7c7fc 100%);
+  color: #fff;
+  border-radius: 7px;
+  font-weight: 600;
+  box-shadow: 0 3px 11px rgba(44, 94, 164, 0.10);
+  transition: background 0.28s, box-shadow 0.23s, transform 0.20s;
+}
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--addEmployeeBtn-inner:hover,
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--refreshEmployeeBtn-inner:hover {
+  background: #3270de;
+  box-shadow: 0 7px 14px rgba(44, 84, 184, .15);
+  transform: scale(1.04);
+}
+
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--addEmployeeBtn-inner:active,
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--refreshEmployeeBtn-inner:active {
+  background: #224a93;
+  box-shadow: 0 1.5px 4px rgba(34,60,200,0.13);
+  transform: scale(0.97);
+}
+
+/* ======== Edit/Delete Row Action Icons ======= */
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--employeeActionsBox-container-skill\.analyzer\.empskillanalyzer---DataManagement--employeeTable-\d+ .sapUiIcon {
+  color: #6fa1f8;
+  background: #f7fafc;
+  border-radius: 6px;
+  padding: 4px 9px;
+  font-size: 1.16rem;
+  margin-right: 4px;
+  transition: background 0.2s, color 0.22s, box-shadow 0.22s;
+}
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--employeeActionsBox-container-skill\.analyzer\.empskillanalyzer---DataManagement--employeeTable-\d+ .sapUiIcon:hover {
+  color: #ffffff;
+  background: #3b82f6;
+  box-shadow: 0 3px 9px rgba(44,90,164,0.14);
+  cursor: pointer;
+}
+
+/* ======== Footer ======= */
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--DataManagementFooter {
+  border-top: 2px solid #dbe4f0;
+  margin-top: 2.3rem;
+  background: #ffffff;
+}
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--DatafooterText {
+  color: #64748b;
+  font-weight: 500;
+  font-size: 0.96rem;
+  opacity: 0.92;
+  letter-spacing: 0.006em;
+  text-align: center;
+  width: 100%;
+}
+
+/* ======== Responsive Adjustments ======= */
+@media (max-width: 990px) {
+  #container-skill\.analyzer\.empskillanalyzer---DataManagement--employeePanel,
+  #container-skill\.analyzer\.empskillanalyzer---DataManagement--skillPanel,
+  #container-skill\.analyzer\.empskillanalyzer---DataManagement--trainingRecommendationPanel,
+  #container-skill\.analyzer\.empskillanalyzer---DataManagement--suggestedCoursePanel {
+      padding: 1.3rem 0.95rem;
+  }
+}
+@media (max-width: 680px) {
+  #container-skill\.analyzer\.empskillanalyzer---DataManagement--entityButtons button { min-width: 85px; padding: 0.38rem 0.7rem; }
+  #container-skill\.analyzer\.empskillanalyzer---DataManagement--employeePanel-header,
+  #container-skill\.analyzer\.empskillanalyzer---DataManagement--skillPanel-header { font-size: 1rem; padding-left: 0.49rem;}
+  #container-skill\.analyzer\.empskillanalyzer---DataManagement--employeePanel,
+  #container-skill\.analyzer\.empskillanalyzer---DataManagement--skillPanel { margin: 0.6rem;}
+}
+
+/* Accessibility: Enhanced focus state for all main Data Management buttons */
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--entityButtons button:focus,
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--addEmployeeBtn-inner:focus,
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--refreshEmployeeBtn-inner:focus {
+  outline: 2px solid #3b82f6 !important;
+  outline-offset: 2px !important;
+}
+
+/* Override SAPUI5 Bar container to flex for centered title with side buttons */
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--dataManagementHeader {
+  display: flex !important;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 1rem; /* optional horizontal padding */
+}
+
+/* Make BarLeft and BarRight fixed width and BarMiddle flex-grow */
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--dataManagementHeader-BarLeft,
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--dataManagementHeader-BarRight {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+}
+
+/* Remove absolute positioning from BAR Middle container and allow it to grow */
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--dataManagementHeader-BarMiddle {
+  position: relative !important;
+  flex: 1 1 auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Inner placeholder container inside BarMiddle */
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--dataManagementHeader-BarPH {
+  position: static !important;
+  width: auto !important;
+  left: auto !important;
+}
+
+/* Title inside BarMiddle - ensure text is centered */
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--dataManagementTitle-inner {
+  text-align: center;
+  width: 100%;
+}
+
+/* Make the BarPH container full width and flex center its content */
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--DataManagementFooter-BarPH {
+  width: 100% !important;
+  display: flex !important;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Center-align the footer text */
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--DatafooterText {
+  text-align: center !important;
+  width: 100%;
+}
+
+/* Container panel - allow enough max-width but keep centered */
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--employeeSkillSearchPanel {
+  max-width: 640px;       /* wider than before to fit all on one line */
+  margin: 2rem auto 2.5rem auto;
+  padding: 1.8rem 2rem 1.2rem 2rem;
+  overflow-x: hidden !important; /* prevent horizontal scrollbar */
+}
+
+/* HBox container: flex row, no wrap */
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--skillSearchHBox {
+  display: flex;
+  flex-wrap: nowrap;      /* all in one line */
+  gap: 1.5rem;            /* spacing between elements */
+  justify-content: flex-start;
+  align-items: center;
+}
+
+/* Label - fixed width, aligned left */
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--employeeIdSearchLabel {
+  flex: 0 0 110px;        /* fixed width */
+  font-weight: 600;
+  color: #2a4365;
+  text-align: left;
+}
+
+/* Input - flexible but limited max-width */
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--employeeSkillSearchInput-inner {
+  flex: 1 1 220px;        /* flexible grows but no more than 220px */
+  max-width: 220px !important;
+  min-width: 180px !important;
+  padding: 0.42rem 1rem !important;
+  font-size: 1rem !important;
+  border-radius: 8px !important;
+  border: 1.5px solid #a3bffa !important;
+  background-color: #f5f8fc !important;
+  transition: border-color 0.25s ease;
+}
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--employeeSkillSearchInput-inner:focus {
+  border-color: #3b82f6 !important;
+  box-shadow: 0 0 7px #3b82f6aa !important;
+}
+
+/* Button - fixed min-width, no expansion */
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--searchSkillsBtn-inner {
+  flex: 0 0 auto;
+  min-width: 140px;
+  padding: 0.6rem 1.6rem;
+  font-size: 1rem;
+  border-radius: 8px;
+  font-weight: 700;
+  background: linear-gradient(91deg, #3b82f6 33%, #85a8f9 98%);
+  color: white;
+  box-shadow: 0 5px 15px rgba(59, 130, 246, 0.28);
+  transition: background 0.3s cubic-bezier(0.22,0.61,0.36,1),
+              box-shadow 0.3s cubic-bezier(0.22,0.61,0.36,1),
+              transform 0.22s;
+  cursor: pointer;
+}
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--searchSkillsBtn-inner:hover {
+  background: #2c5bdd;
+  box-shadow: 0 8px 24px rgba(44, 90, 164, 0.34);
+  transform: translateY(-3px) scale(1.05);
+}
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--searchSkillsBtn-inner:active {
+  background: #1d409b;
+  box-shadow: 0 2px 6px rgba(27, 68, 135, 0.3);
+  transform: translateY(1.5px) scale(0.98);
+}
+
+/* Responsive: on narrow screens, stack vertically */
+@media (max-width: 680px) {
+  #container-skill\.analyzer\.empskillanalyzer---DataManagement--skillSearchHBox {
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1rem;
+  }
+  #container-skill\.analyzer\.empskillanalyzer---DataManagement--employeeIdSearchLabel,
+  #container-skill\.analyzer\.empskillanalyzer---DataManagement--employeeSkillSearchInput-inner,
+  #container-skill\.analyzer\.empskillanalyzer---DataManagement--searchSkillsBtn-inner {
+      flex: 1 1 100% !important;
+      max-width: 100% !important;
+      min-width: unset !important;
+      text-align: center;
+  }
+  #container-skill\.analyzer\.empskillanalyzer---DataManagement--employeeIdSearchLabel {
+      padding-bottom: 0.3rem;
+  }
+}
+
+/* Fix search icon size and spacing inside the search button */
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--searchSkillsBtn-inner .sapUiIcon {
+  font-size: 1.15rem !important;         /* moderately sized icon */
+  line-height: 1;                        /* remove extra vertical space */
+  vertical-align: middle;                /* align icon with text */
+  margin-right: 0.4rem;                  /* space between icon and text */
+  overflow: hidden;                      /* prevent overflow */
+  text-overflow: clip;
+  white-space: nowrap;
+}
+
+/* Adjust button padding to fit icon + label properly */
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--searchSkillsBtn-inner {
+  padding-left: 1.3rem;                  /* add extra left padding for icon */
+  padding-right: 1.6rem;
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Optional: Ensure button text + icon stay on one line */
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--searchSkillsBtn-inner .sapMBtnContent {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+
+/* Widen the entity selection panel to avoid scrollbar */
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--entitySelectionPanel {
+  max-width: 780px;                /* increased width */
+  margin: 2rem auto 2rem auto;
+  padding: 1.2rem 2.5rem 1.2rem 1.5rem;   /* extra right padding */
+  overflow-x: hidden !important;  /* hide horizontal scroll */
+  box-sizing: border-box;
+}
+
+/* Widen buttons container, keep nowrap */
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--entityButtons {
+  max-width: 760px;
+  margin: 0 auto;
+  display: flex !important;
+  flex-wrap: nowrap !important;
+  gap: 1.1rem;
+  justify-content: center !important;
+}
+
+/* Button wrappers natural size */
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--entityButtons > div {
+  flex: 0 0 auto !important;
+  margin: 0 !important;
+}
+
+/* Buttons size - consistent with extra padding */
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--entityButtons button {
+  min-width: 140px;
+  max-width: 160px;           /* slightly wider for comfort */
+  height: 38px;
+  font-size: 1rem;
+  padding: 0 1.3rem;
+  font-weight: 600;
+  border-radius: 8px;
+  box-shadow: 0 2px 7px rgba(45, 70, 130, 0.07);
+}
+
+/* Hover effect */
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--entityButtons button:hover {
+  box-shadow: 0 6px 14px rgba(45, 70, 130, 0.14);
+  transform: translateY(-3px) scale(1.04);
+}
+
+/* Responsive, wrap on smaller screens */
+@media (max-width: 790px) {
+  #container-skill\.analyzer\.empskillanalyzer---DataManagement--entitySelectionPanel,
+  #container-skill\.analyzer\.empskillanalyzer---DataManagement--entityButtons {
+      max-width: 98vw;
+  }
+  #container-skill\.analyzer\.empskillanalyzer---DataManagement--entityButtons {
+      flex-wrap: wrap !important;
+      gap: 0.75rem;
+      justify-content: center !important;
+  }
+  #container-skill\.analyzer\.empskillanalyzer---DataManagement--entityButtons button {
+      min-width: 110px;
+      max-width: 140px;
+      font-size: 0.93rem;
+      height: 36px;
+      padding: 0.5rem 0.8rem;
+  }
+}
+/* Panel: make wide enough for 4 buttons, but still centered and not overflowing */
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--entitySelectionPanel {
+  max-width: 980px;   /* Room for 4 wide buttons and spacing */
+  min-width: 340px;
+  margin: 2rem auto 2rem auto;
+  padding: 1.3rem 2.2rem 1.3rem 2.2rem;  /* even horizontal padding */
+  overflow-x: hidden !important;     /* always hide any horizontal scroll */
+  box-sizing: border-box;
+}
+
+/* Button flex box: never wrap on large screens; center content */
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--entityButtons {
+  max-width: 940px;
+  margin: 0 auto;
+  display: flex !important;
+  flex-wrap: nowrap !important;  /* keeps buttons on one row */
+  gap: 1.5rem;
+  justify-content: center !important;
+  overflow-x: visible;           /* prevents any accidental scrollbar */
+}
+
+/* Each button container: never shrink below content */
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--entityButtons > div {
+  flex: 0 0 auto !important;
+  margin: 0 !important;
+}
+
+/* Button size: wide enough for longest label (wraps if absolutely necessary) */
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--entityButtons button {
+  min-width: 160px;
+  max-width: 220px;                 /* lets 'Training Recommendations' fit */
+  padding: 0 1.2rem;
+  font-size: 1.04rem;
+  height: auto;
+  font-weight: 600;
+  border-radius: 9px;
+  white-space: normal !important;   /* allow wrapping for very long text */
+  word-break: break-word;
+  box-shadow: 0 2px 8px rgba(42, 81, 170, 0.09);
+  transition: box-shadow 0.23s, background 0.23s;
+  text-align: center;
+}
+
+/* Button Content: wrap if needed, no clipping */
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--entityButtons button .sapMBtnContent {
+  white-space: normal !important;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  line-height: 1.25;
+  text-align: center;
+}
+
+/* Nice hover effect */
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--entityButtons button:hover {
+  box-shadow: 0 6px 14px rgba(45, 70, 130, 0.15);
+  transform: translateY(-2px) scale(1.035);
+}
+
+/* Responsive: wrap on smaller screens WITH NO SCROLLBAR */
+@media (max-width: 1050px) {
+  #container-skill\.analyzer\.empskillanalyzer---DataManagement--entitySelectionPanel,
+  #container-skill\.analyzer\.empskillanalyzer---DataManagement--entityButtons {
+      max-width: 98vw;
+      padding: 1.1rem 1vw;
+  }
+  #container-skill\.analyzer\.empskillanalyzer---DataManagement--entityButtons {
+      flex-wrap: wrap !important;
+      gap: 1rem;
+  }
+}
+
+@media (max-width: 650px) {
+  #container-skill\.analyzer\.empskillanalyzer---DataManagement--entityButtons button {
+      min-width: 110px;
+      max-width: 100vw;
+      font-size: 0.97rem;
+      padding: 0.4rem 0.5rem;
+  }
+}
+/* Let button text wrap and be fully visible */
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--entityButtons button {
+  max-width: 240px !important;  /* wider max width for longer label */
+  height: auto !important;      /* allow auto height */
+  white-space: normal !important;  /* allow wrapping */
+  padding: 0.6rem 1.3rem !important;
+  line-height: 1.25 !important;
+}
+
+/* Button content styling for wrapping */
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--entityButtons button .sapMBtnContent {
+  white-space: normal !important;
+  word-break: break-word;
+  overflow-wrap: break-word;
+  text-align: center;
+}
+
+/* Optionally, if you want to center shorter button texts vertically too */
+#container-skill\.analyzer\.empskillanalyzer---DataManagement--entityButtons button .sapMBtnInner {
+  display: flex !important;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+/* ===== Overall Page Layout ===== */
+#container-skill\.analyzer\.empskillanalyzer---Skill_Analyzer--skillAnalyzerPage {
+  background-color: #f9fafc;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ===== Custom Header Bar ===== */
+#container-skill\.analyzer\.empskillanalyzer---Skill_Analyzer--skillAnalyzerHeader {
+  background: linear-gradient(93deg, #dce8ff 0%, #f4f6f8 100%);
+  box-shadow: 0 4px 16px rgba(36, 67, 247, 0.07);
+  padding: 0.75rem 1.5rem;
+  align-items: center;
+}
+
+/* Header Title Styling */
+#container-skill\.analyzer\.empskillanalyzer---Skill_Analyzer--skillAnalyzerTitle-inner {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #34495e;
+  text-align: center;
+  width: 100%;
+}
+
+/* AI header icon styling */
+#container-skill\.analyzer\.empskillanalyzer---Skill_Analyzer--aiHeaderIcon {
+  color: #5a67d8;
+}
+
+/* Back button styling */
+#container-skill\.analyzer\.empskillanalyzer---Skill_Analyzer--backToHomeBtn {
+  font-weight: 700;
+}
+
+/* ===== Scroll Container (main scroll area) ===== */
+#container-skill\.analyzer\.empskillanalyzer---Skill_Analyzer--skillAnalyzerContent {
+  background-color: transparent;
+  padding: 1rem 2rem 3rem 2rem; /* space around content */
+  height: 100%;
+}
+
+/* ===== Panels Styling (Employee Selection, AI Controls, Details, etc.) ===== */
+.sapMPanel {
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(44, 94, 164, 0.07);
+  background-color: #fff;
+  margin-bottom: 2.4rem;
+  transition: box-shadow 0.28s cubic-bezier(0.22,0.61,0.36,1);
+}
+
+.sapMPanel:hover {
+  box-shadow: 0 10px 28px rgba(44, 94, 164, 0.12);
+}
+
+/* Panel headers */
+.sapMPanelHdr {
+  font-size: 1.3rem !important;
+  font-weight: 700 !important;
+  color: #214a7f !important;
+  border-left: 5px solid #3b82f6 !important;
+  padding-left: 1rem !important;
+  background: linear-gradient(90deg, rgba(184, 221, 255, 0.15), rgba(235, 246, 255, 0.05));
+  user-select: none;
+}
+
+/* ===== Employee Selection Section ===== */
+#container-skill\.analyzer\.empskillanalyzer---Skill_Analyzer--employeeSelectionPanel .sapMPanelContent {
+  padding: 1rem 1.2rem 1.6rem 1.2rem;
+}
+
+#container-skill\.analyzer\.empskillanalyzer---Skill_Analyzer--employeeInputBox {
+  gap: 1rem;
+}
+
+#container-skill\.analyzer\.empskillanalyzer---Skill_Analyzer--employeeLabel {
+  font-weight: 600;
+  min-width: 85px;
+  user-select: none;
+}
+
+/* ComboBox - make it wider, visually consistent */
+#container-skill\.analyzer\.empskillanalyzer---Skill_Analyzer--employeeComboBox {
+  min-width: 280px;
+  max-width: 350px;
+}
+
+/* ===== AI Analysis Controls Section ===== */
+#container-skill\.analyzer\.empskillanalyzer---Skill_Analyzer--aiAnalysisPanel .sapMPanelContent {
+  padding: 1rem 1.5rem;
+}
+
+#container-skill\.analyzer\.empskillanalyzer---Skill_Analyzer--analysisButtonsBox {
+  gap: 1.5rem;
+}
+
+#container-skill\.analyzer\.empskillanalyzer---Skill_Analyzer--startAnalysisBtn,
+#container-skill\.analyzer\.empskillanalyzer---Skill_Analyzer--generateRecommendationsBtn {
+  min-width: 190px;
+  border-radius: 10px;
+  font-weight: 700;
+  box-shadow: 0 3px 10px rgba(59, 130, 246, 0.2);
+  transition: background-color 0.25s, box-shadow 0.25s, transform 0.22s;
+}
+
+#container-skill\.analyzer\.empskillanalyzer---Skill_Analyzer--startAnalysisBtn:hover,
+#container-skill\.analyzer\.empskillanalyzer---Skill_Analyzer--generateRecommendationsBtn:hover {
+  box-shadow: 0 7px 22px rgba(59, 130, 246, 0.35);
+  transform: translateY(-4px) scale(1.04);
+}
+
+#container-skill\.analyzer\.empskillanalyzer---Skill_Analyzer--startAnalysisBtn:active,
+#container-skill\.analyzer\.empskillanalyzer---Skill_Analyzer--generateRecommendationsBtn:active {
+  transform: translateY(2px) scale(0.97);
+}
+
+/* Progress Indicator alignment */
+#container-skill\.analyzer\.empskillanalyzer---Skill_Analyzer--analysisProgress {
+  margin-left: 18px;
+  flex-shrink: 0;
+}
+
+/* AI status text */
+#container-skill\.analyzer\.empskillanalyzer---Skill_Analyzer--aiStatusText {
+  font-size: 1rem;
+  color: #2e3a59;
+  margin-top: 1rem;
+  user-select: none;
+}
+
+/* ===== Employee Details Section ===== */
+#container-skill\.analyzer\.empskillanalyzer---Skill_Analyzer--employeeDetailsPanel,
+#container-skill\.analyzer\.empskillanalyzer---Skill_Analyzer--currentSkillsPanel,
+#container-skill\.analyzer\.empskillanalyzer---Skill_Analyzer--aiResultsPanel {
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#container-skill\.analyzer\.empskillanalyzer---Skill_Analyzer--employeeDetailsForm {
+  background-color: #fafbfc;
+  padding: 1rem 1.3rem;
+  border-radius: 10px;
+}
+
+#container-skill\.analyzer\.empskillanalyzer---Skill_Analyzer--employeeDetailsForm Label {
+  font-weight: 600 !important;
+  color: #34495e !important;
+}
+
+#container-skill\.analyzer\.empskillanalyzer---Skill_Analyzer--employeeDetailsForm Text {
+  font-weight: 500 !important;
+  font-size: 1rem !important;
+  color: #2c3e50 !important;
+}
+
+/* ===== Tables Styling ===== */
+
+/* Tables background */
+.sapMTable {
+  border-radius: 10px !important;
+  box-shadow: 0 4px 12px rgba(44, 90, 164, 0.1) !important;
+  background-color: #f7faff !important;
+  overflow: hidden !important;
+}
+
+/* Table header font */
+.sapMTable th,
+.sapMTable thead tr th {
+  font-weight: 700 !important;
+  font-size: 1.05rem !important;
+  color: #21335b !important;
+  text-align: left !important;
+  padding: 0.8rem 1rem !important;
+}
+
+/* Table rows */
+.sapMTable tbody tr {
+  border-bottom: 1px solid #e4e9f0;
+  transition: background-color 0.25s;
+}
+
+.sapMTable tbody tr:hover {
+  background-color: #e9f2fd !important;
+}
+
+/* Text in tables */
+.sapMTable td,
+.sapMTable tbody tr td {
+  font-size: 0.95rem !important;
+  color: #34495e !important;
+  padding: 0.7rem 1rem !important;
+}
+
+/* ObjectStatus sizes */
+.sapMObjectStatus {
+  font-size: 0.95rem !important;
+}
+
+/* Links in recommendations table */
+#container-skill\.analyzer\.empskillanalyzer---Skill_Analyzer--recommendationsTable a,
+#container-skill\.analyzer\.empskillanalyzer---Skill_Analyzer--recommendationsTable Link {
+  color: #3769e8;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/* ===== AI Insights Panel ===== */
+#container-skill\.analyzer\.empskillanalyzer---Skill_Analyzer--aiInsightsPanel .sapMPanelContent {
+  padding: 1rem 1.2rem;
+}
+
+#container-skill\.analyzer\.empskillanalyzer---Skill_Analyzer--aiInsightsText {
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #2c3e50;
+  user-select: text;
+}
+
+/* Insights box spacing */
+#container-skill\.analyzer\.empskillanalyzer---Skill_Analyzer--insightsBox {
+  gap: 1rem;
+}
+
+/* Export Report Button */
+#container-skill\.analyzer\.empskillanalyzer---Skill_Analyzer--exportAnalysisReportBtn {
+  background: linear-gradient(91deg, #3b82f6 33%, #85a8f9 98%);
+  color: white;
+  font-weight: 700;
+  border-radius: 10px;
+  padding: 0.65rem 1.8rem;
+  box-shadow: 0 6px 20px rgba(59, 130, 246, 0.3);
+  transition: background-color 0.3s ease, box-shadow 0.3s ease, transform 0.2s ease;
+}
+
+#container-skill\.analyzer\.empskillanalyzer---Skill_Analyzer--exportAnalysisReportBtn:hover {
+  background: #2c5bdd;
+  box-shadow: 0 8px 24px rgba(44, 90, 164, 0.4);
+  transform: translateY(-3px) scale(1.05);
+}
+
+#container-skill\.analyzer\.empskillanalyzer---Skill_Analyzer--exportAnalysisReportBtn:active {
+  background: #1d409b;
+  box-shadow: 0 2px 5px rgba(27, 68, 135, 0.33);
+  transform: translateY(2px) scale(0.97);
+}
+
+/* ===== Footer Styling ===== */
+#container-skill\.analyzer\.empskillanalyzer---Skill_Analyzer--skillAnalyzerFooter {
+  background-color: #ffffff;
+  padding: 1rem 0;
+  border-top: 1.5px solid #dce3f1;
+  text-align: center;
+  box-shadow: 0 -2px 6px rgba(36, 67, 247, 0.03);
+}
+
+/* Center footer middle text */
+#container-skill\.analyzer\.empskillanalyzer---Skill_Analyzer--skillAnalyzerFooter .sapMBarContentMiddle {
+  display: flex !important;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+/* Footer text */
+#container-skill\.analyzer\.empskillanalyzer---Skill_Analyzer--aiFooterText {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #64748b;
+  user-select: none;
+}
+
+/* ===== Responsive Adjustments ===== */
+@media (max-width: 920px) {
+  #container-skill\.analyzer\.empskillanalyzer---Skill_Analyzer--skillAnalyzerContent {
+      padding: 1rem 1rem 2rem 1rem;
+  }
+  #container-skill\.analyzer\.empskillanalyzer---Skill_Analyzer--employeeComboBox {
+      max-width: 100%;
+  }
+  #container-skill\.analyzer\.empskillanalyzer---Skill_Analyzer--analysisButtonsBox {
+      flex-wrap: wrap !important;
+      gap: 1rem;
+  }
+}
+
+@media (max-width: 600px) {
+  /* Panels full width on small screens */
+  .sapMPanel {
+      margin-left: 0.6rem !important;
+      margin-right: 0.6rem !important;
+      max-width: none !important;
+  }
+
+  #container-skill\.analyzer\.empskillanalyzer---Skill_Analyzer--employeeInputBox,
+  #container-skill\.analyzer\.empskillanalyzer---Skill_Analyzer--analysisButtonsBox {
+      flex-direction: column !important;
+      gap: 1rem;
+  }
+
+  #container-skill\.analyzer\.empskillanalyzer---Skill_Analyzer--employeeLabel,
+  #container-skill\.analyzer\.empskillanalyzer---Skill_Analyzer--employeeComboBox {
+      width: 100% !important;
+  }
+
+  #container-skill\.analyzer\.empskillanalyzer---Skill_Analyzer--startAnalysisBtn,
+  #container-skill\.analyzer\.empskillanalyzer---Skill_Analyzer--generateRecommendationsBtn {
+      width: 100% !important;
+      max-width: 100% !important;
+  }
+
+  /* Tables: full width */
+  .sapMTable {
+      font-size: 0.9rem !important;
+  }
+}
+
+/* Make the Bar container use flexbox to manage left, middle, and right content */
+#container-skill\.analyzer\.empskillanalyzer---SkillAnalyzer--skillAnalyzerHeader {
+  display: flex !important;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 1rem; /* optional horizontal padding */
+  position: relative; /* reset any special positioning */
+}
+
+/* Bar left (back button) and right (icon) containers should keep natural size */
+#container-skill\.analyzer\.empskillanalyzer---SkillAnalyzer--skillAnalyzerHeader-BarLeft,
+#container-skill\.analyzer\.empskillanalyzer---SkillAnalyzer--skillAnalyzerHeader-BarRight {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+}
+
+/* Bar middle container takes remaining space and centers content */
+#container-skill\.analyzer\.empskillanalyzer---SkillAnalyzer--skillAnalyzerHeader-BarMiddle {
+  position: relative !important;
+  flex: 1 1 auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: visible !important;
+}
+
+/* Remove the absolute positioning and fixed width SAPUI5 applies to the internal BarPH container */
+#container-skill\.analyzer\.empskillanalyzer---SkillAnalyzer--skillAnalyzerHeader-BarPH {
+  position: static !important;
+  width: auto !important;
+  left: auto !important;
+}
+
+/* Center the title text itself */
+#container-skill\.analyzer\.empskillanalyzer---SkillAnalyzer--skillAnalyzerTitle-inner {
+  text-align: center;
+  white-space: normal; /* let text wrap if needed */
+  max-width: 100%; /* ensure it doesn't overflow */
+  overflow-wrap: break-word; /* prevent overflow on long text */
+}
+
+
+
+#container-skill\.analyzer\.empskillanalyzer---SkillAnalyzer--employeeSelectionPanel {
+  width: 800px !important;
+  height: 80px !important;
+  margin: 32px !important;
+  padding: 0 !important;
+  border: none !important;
+  box-sizing: border-box;
+}
+#container-skill\.analyzer\.empskillanalyzer---SkillAnalyzer--aiAnalysisPanel {
+    width: 900px !important;
+    height: 117px !important;
+    margin: 32px !important;
+    padding: 0 !important;
+    border: none !important;
+    box-sizing: border-box;
+}
+
+
+/* Responsive for mobile/smaller screens */
+@media (max-width: 768px) {
+    #container-skill\.analyzer\.empskillanalyzer---SkillAnalyzer--employeeSelectionPanel,
+    #container-skill\.analyzer\.empskillanalyzer---SkillAnalyzer--aiAnalysisPanel {
+        width: 95vw !important;      /* nearly full viewport width */
+        height: auto !important;    /* adjust height to content */
+        margin: 16px auto !important; /* smaller vertical margins, horizontally centered */
+        padding: 1rem !important;   /* padding inside for touch comfort */
+    }
+}
+
+
+
+/* Responsive mobile styling for both panels */
+@media (max-width: 768px) {
+    #container-skill\.analyzer\.empskillanalyzer---SkillAnalyzer--employeeSelectionPanel,
+    #container-skill\.analyzer\.empskillanalyzer---SkillAnalyzer--aiAnalysisPanel {
+        width: 95vw !important;      /* nearly full viewport width */
+        height: auto !important;    /* automatic height to fit content */
+        margin: 16px auto !important; /* smaller vertical margins, centered horizontally */
+        padding: 1rem !important;   /* added padding for touch comfort */
+    }
+}
+
+/* Desktop view - matches your box model image */
+#container-skill\.analyzer\.empskillanalyzer---SkillAnalyzer--employeeDetailsPanel {
+  width: 995px !important;
+  height: 130px !important;
+  margin: 32px !important;
+  padding: 0 !important;
+  border: none !important;
+  box-sizing: border-box;
+}
+
+/* Responsive mobile view */
+@media (max-width: 768px) {
+  #container-skill\.analyzer\.empskillanalyzer---SkillAnalyzer--employeeDetailsPanel {
+      width: 95vw !important;        /* almost full viewport width */
+      min-width: 0 !important;
+      height: auto !important;       /* auto height for content */
+      margin: 16px auto !important;  /* smaller vertical margin, center horizontally */
+      padding: 1rem !important;
+  }
+}
+
+/* Desktop view - matching the box model image */
+#container-skill\.analyzer\.empskillanalyzer---SkillAnalyzer--currentSkillsPanel {
+  width: 1060px !important;
+  height: 149px !important;
+  margin: 32px !important;
+  padding: 0 !important;
+  border: none !important;
+  box-sizing: border-box;
+}
+
+/* Responsive design for mobile/tablet */
+@media (max-width: 800px) {
+  #container-skill\.analyzer\.empskillanalyzer---SkillAnalyzer--currentSkillsPanel {
+      width: 95vw !important;        /* almost full viewport width */
+      min-width: 0 !important;
+      height: auto !important;       /* expands with content */
+      margin: 16px auto !important;  /* reduced and centered */
+      padding: 1rem !important;
+  }
+}
+
+/* Desktop view: match your box model exactly */
+#container-skill\.analyzer\.empskillanalyzer---SkillAnalyzer--aiResultsPanel {
+  width: 1300px !important;
+  height: auto !important;
+  margin: 32px !important;
+  padding: 0 !important;
+  border: none !important;
+  box-sizing: border-box;
+}
+
+/* Mobile/tablet responsive */
+@media (max-width: 900px) {
+  #container-skill\.analyzer\.empskillanalyzer---SkillAnalyzer--aiResultsPanel {
+      width: 97vw !important;
+      min-width: 0 !important;
+      height: auto !important;
+      margin: 16px auto !important;
+      padding: 1rem !important;
+  }
+}
+
+#container-skill\.analyzer\.empskillanalyzer---SkillAnalyzer--skillAnalyzerHeader {
+  font-size: 1.34rem;
+  font-weight: 700;
+  color: #214a7f;
+  margin-bottom: 1.9rem;
+  border-left: 5px solid #3b82f6;
+  padding-left: 1.09rem;
+  background: linear-gradient(89deg,lightblue,rgba(235,246,255,0.025));
+}
+
+/* Container padding and overall sizing */
+#container-skill\.analyzer\.empskillanalyzer---SkillAnalyzer--chatDialog {
+  padding-top: 40px !important;  /* keep SAPUI5 padding */
+  max-width: 996px !important;
+  max-height: 532px !important;
+  box-sizing: border-box;
+}
+
+/* Message panel container: fixed height and vertical scroll */
+#container-skill\.analyzer\.empskillanalyzer---SkillAnalyzer--chatMessagePanel {
+  height: 300px !important;
+  overflow-y: auto;
+  padding: 0 0.5rem;  /* Horizontal padding inside panel */
+  box-sizing: border-box;
+  background-color: #f9f9f9; /* subtle background for chat area */
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+/* Message list styling */
+#container-skill\.analyzer\.empskillanalyzer---SkillAnalyzer--chatMessageList-listUl {
+  padding: 0 0.25rem;
+}
+
+/* Chat messages: space between user and bot */
+.sapMLIB[role="listitem"] {
+  margin-bottom: 0.75rem;
+}
+
+/* Different background and alignment for User messages */
+.sapMLIB[role="listitem"]:has(.sapMTitle[title="User"]) > div {
+  background-color: #daf1da; /* Light green */
+  padding: 0.5rem 0.75rem;
+  border-radius: 12px 12px 0 12px;
+  max-width: 75%;
+  margin-left: auto;
+  text-align: right;
+}
+
+/* Different background and alignment for Bot messages */
+.sapMLIB[role="listitem"]:has(.sapMTitle[title="Bot"]) > div {
+  background-color: #e6e6e6; /* Light gray */
+  padding: 0.5rem 0.75rem;
+  border-radius: 12px 12px 12px 0;
+  max-width: 75%;
+  margin-right: auto;
+  text-align: left;
+}
+
+/* Input and send button container */
+#container-skill\.analyzer\.empskillanalyzer---SkillAnalyzer--chatInputHBox {
+  margin-top: 1rem !important;
+  padding: 0 0.5rem;
+  box-sizing: border-box;
+}
+
+/* Input styling */
+#container-skill\.analyzer\.empskillanalyzer---SkillAnalyzer--chatInput .sapMInputBaseInner {
+  font-size: 1rem;
+  padding: 0.5rem 0.75rem;
+}
+
+/* Send button styling */
+#container-skill\.analyzer\.empskillanalyzer---SkillAnalyzer--chatSendButton {
+  width: 80px;
+  min-width: auto;
+}
+
+/* Close button in dialog footer */
+#container-skill\.analyzer\.empskillanalyzer---SkillAnalyzer--chatCloseButton {
+  background-color: transparent;
+  border: none;
+  color: #555;
+  font-weight: 600;
+}
+
+/* Dialog header title styling */
+#container-skill\.analyzer\.empskillanalyzer---SkillAnalyzer--chatDialog-title-inner {
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+
+/* Scrollbar styling for chat message panel (WebKit based browsers) */
+#container-skill\.analyzer\.empskillanalyzer---SkillAnalyzer--chatMessagePanel::-webkit-scrollbar {
+  width: 10px;
+}
+#container-skill\.analyzer\.empskillanalyzer---SkillAnalyzer--chatMessagePanel::-webkit-scrollbar-thumb {
+  background-color: #bbb;
+  border-radius: 5px;
+}
+#container-skill\.analyzer\.empskillanalyzer---SkillAnalyzer--chatMessagePanel::-webkit-scrollbar-track {
+  background-color: #f0f0f0;
+}
+
+/* Responsive adjustments: full width on smaller screens */
+@media screen and (max-width: 600px) {
+  #container-skill\.analyzer\.empskillanalyzer---SkillAnalyzer--chatDialog {
+      max-width: 100% !important;
+      max-height: 100% !important;
+      left: 0 !important;
+      top: 0 !important;
+      border-radius: 0;
+      padding-top: 30px !important;
+  }
+}
+
+#container-skill\.analyzer\.empskillanalyzer---SkillAnalyzer--chatDialog-title-inner {
+  display: block;
+  text-align: center !important;
+  width: 100%;
+  padding-right: 0.5rem !important;
+}
+
+#container-skill\.analyzer\.empskillanalyzer---SkillAnalyzer--chatDialog-header-BarPH {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  padding-left: 35px !important;
+  padding-right: 20px;
+  box-sizing: border-box;
+}
+
+#container-skill\.analyzer\.empskillanalyzer---SkillAnalyzer--chatDialog-title {
+  width: 100%;
+  text-align: center !important; /* force centering */
+}
+
+#container-skill\.analyzer\.empskillanalyzer---SkillAnalyzer--chatDialog-title-inner {
+  display: inline-block;
+  width: auto;
+  text-align: center;
+  font-weight: 700;
+}
+

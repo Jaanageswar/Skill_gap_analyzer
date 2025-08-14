@@ -1,0 +1,46 @@
+### Test the new addTrainingRecommendationsToSuggestedCourses function
+
+### First, let's check what training recommendations exist for JavaScript
+GET http://localhost:4004/odata/v4/employee/TrainingRecommendation?$filter=skillName eq 'JavaScript'
+Accept: application/json
+
+###
+
+### Check current suggested courses for employee 101
+GET http://localhost:4004/odata/v4/employee/SuggestedCourse?$filter=employee_ID eq 101&$expand=course
+Accept: application/json
+
+###
+
+### Test the new function - Add JavaScript training recommendations to employee 101
+POST http://localhost:4004/odata/v4/employee/addTrainingRecommendationsToSuggestedCourses
+Content-Type: application/json
+Accept: application/json
+
+{
+  "employeeID": 101,
+  "skillName": "JavaScript"
+}
+
+###
+
+### Check suggested courses for employee 101 after adding recommendations
+GET http://localhost:4004/odata/v4/employee/SuggestedCourse?$filter=employee_ID eq 101&$expand=course
+Accept: application/json
+
+###
+
+### Test adding ALL training recommendations for employee 102
+POST http://localhost:4004/odata/v4/employee/addTrainingRecommendationsToSuggestedCourses
+Content-Type: application/json
+Accept: application/json
+
+{
+  "employeeID": 102
+}
+
+###
+
+### Check suggested courses for employee 102 after adding all recommendations
+GET http://localhost:4004/odata/v4/employee/SuggestedCourse?$filter=employee_ID eq 102&$expand=course
+Accept: application/json

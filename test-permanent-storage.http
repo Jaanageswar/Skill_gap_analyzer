@@ -1,0 +1,71 @@
+### Test Permanent Storage of AI-Generated Data
+
+### 1. Check current Training Recommendations (should include AI-generated ones)
+GET http://localhost:4004/odata/v4/employee/TrainingRecommendation?$orderby=createdAt desc&$top=10
+Accept: application/json
+
+###
+
+### 2. Check current Suggested Courses (should include AI-generated ones)
+GET http://localhost:4004/odata/v4/employee/SuggestedCourse?$orderby=createdAt desc&$top=10&$expand=course,employee
+Accept: application/json
+
+###
+
+### 3. Create a new AI-suggested Training Recommendation (simulating AI behavior)
+POST http://localhost:4004/odata/v4/employee/TrainingRecommendation
+Content-Type: application/json
+Accept: application/json
+
+{
+  "ID": 500,
+  "courseName": "AI-Generated Advanced React Testing",
+  "platform": "AI Learning Hub",
+  "link": "https://ai-learning-hub.com/react-testing",
+  "skillName": "React Testing"
+}
+
+###
+
+### 4. Add this AI-suggested course to Suggested Courses for Employee 101
+POST http://localhost:4004/odata/v4/employee/SuggestedCourse
+Content-Type: application/json
+Accept: application/json
+
+{
+  "course_ID": 500,
+  "employee_ID": 101
+}
+
+###
+
+### 5. Verify the data persists - Check Training Recommendations again
+GET http://localhost:4004/odata/v4/employee/TrainingRecommendation?$filter=ID eq 500
+Accept: application/json
+
+###
+
+### 6. Verify the data persists - Check Suggested Courses again
+GET http://localhost:4004/odata/v4/employee/SuggestedCourse?$filter=course_ID eq 500&$expand=course,employee
+Accept: application/json
+
+###
+
+### 7. Restart server test - Stop and restart the server, then check if data still exists
+### (This would be done manually by stopping/starting the server)
+
+### 8. After server restart - Check if our AI-generated data still exists
+GET http://localhost:4004/odata/v4/employee/TrainingRecommendation?$filter=ID eq 500
+Accept: application/json
+
+###
+
+### 9. Check all Training Recommendations created by AI (look for recent timestamps)
+GET http://localhost:4004/odata/v4/employee/TrainingRecommendation?$filter=createdBy eq 'anonymous'&$orderby=createdAt desc
+Accept: application/json
+
+###
+
+### 10. Check all Suggested Courses created by AI (look for recent timestamps)
+GET http://localhost:4004/odata/v4/employee/SuggestedCourse?$filter=createdBy eq 'anonymous'&$orderby=createdAt desc&$expand=course
+Accept: application/json
